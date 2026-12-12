@@ -1,0 +1,12 @@
+model_id,correct_131,accuracy_131,el054_correct,correct_130,accuracy_without_el054
+logreg,119,0.908397,False,119,0.915385
+svm,123,0.938931,False,123,0.946154
+knn,111,0.847328,False,111,0.853846
+dtree,96,0.732824,False,96,0.738462
+mlp,118,0.900763,False,118,0.907692
+cnn,118,0.900763,True,117,0.900000
+cnn-seed1,120,0.916031,True,119,0.915385
+cnn-seed2,117,0.893130,True,116,0.892308
+ens-cnn-mlp,120,0.916031,False,120,0.923077
+ens-cnn-mlp-logreg,121,0.923664,False,121,0.930769
+cnn-x3,120,0.916031,True,119,0.915385

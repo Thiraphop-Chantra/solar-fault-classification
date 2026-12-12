@@ -1,0 +1,15 @@
+item,finding,pass,evidence
+test access log,2 reads,True,2026-12-02T05:45:55+00:00 008ca5e S3 one-time evaluation of all frozen models (D33): test imag; 2026-12-02T10:26:19+00:00 39c1065 S3 one-command pipeline check (D33): the frozen configs retr
+docs/frozen.md first committed before the first test read,008ca5e at 2026-12-01T18:38:51+00:00,True,first read 2026-12-02T05:45:55+00:00 (11.1 h later)
+manifest.yaml never changed after it was committed,1 commit(s): ['008ca5e 2026-12-02T01:38:51+07:00'],True,
+the first read ran at the freeze commit,008ca5e,True,
+results/test/ first committed after the first read,2026-12-02T06:34:40+00:00,True,
+results/tuning: last change before the first read,2026-11-29T15:59:29+00:00,True,2 commit(s)
+results/cnn: last change before the first read,2026-12-01T18:00:01+00:00,True,2 commit(s)
+results/selection: last change before the first read,2026-12-01T18:00:01+00:00,True,1 commit(s)
+configs/models/frozen: last change before the first read,2026-11-29T15:59:29+00:00,True,1 commit(s)
+configs/models/cnn_frozen.yaml: last change before the first read,2026-12-01T18:00:01+00:00,True,1 commit(s)
+test feature cache written after the first read,2026-12-02T06:04:23.574722+00:00,True,4 files
+"at the freeze commit, evaluate_test checks the manifest before it reads the test set","verify at char 6824, read at char 7123",True,"a failed check raises SystemExit before test_table, so a logged read implies a passed check"
+every model file on disk matches the manifest SHA-256,0 mismatches,True,[]
+prediction-path code unchanged since the freeze commit,no change,True,

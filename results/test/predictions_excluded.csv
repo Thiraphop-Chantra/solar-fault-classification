@@ -1,0 +1,155 @@
+model_id,relpath,repeat,fold,label,pred,p_Bird-drop,p_Clean,p_Dusty,p_Electrical-damage,p_Physical-Damage,p_Snow-Covered
+logreg,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.999924,0.000000,0.000069,0.000002,0.000003,0.000002
+logreg,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.970985,0.000007,0.024428,0.004287,0.000122,0.000171
+logreg,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.999924,0.000000,0.000069,0.000002,0.000003,0.000002
+logreg,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.999995,0.000000,0.000002,0.000001,0.000001,0.000000
+logreg,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.999954,0.000000,0.000013,0.000031,0.000001,0.000001
+logreg,Clean/Clean (20).jpg,0,0,Clean,Clean,0.000168,0.710682,0.277427,0.000303,0.000482,0.010938
+logreg,Clean/Clean (41).jpg,0,0,Clean,Electrical-damage,0.000000,0.039590,0.001163,0.958091,0.001123,0.000033
+logreg,Clean/Clean (44).jpg,0,0,Clean,Clean,0.000000,0.999598,0.000017,0.000012,0.000062,0.000312
+logreg,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.997773,0.000002,0.001039,0.000013,0.001018,0.000155
+logreg,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.000010,0.015565,0.971249,0.000168,0.001089,0.011918
+logreg,Dusty/Dust (40).jpg,0,0,Dusty,Dusty,0.000001,0.046379,0.953003,0.000018,0.000463,0.000136
+logreg,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.000034,0.931909,0.067135,0.000077,0.000027,0.000819
+logreg,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.012461,0.972220,0.013396,0.000373,0.000261,0.001289
+logreg,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.000001,0.000014,0.000001,0.000003,0.000007,0.999974
+svm,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.897243,0.004253,0.097957,0.000056,0.000484,0.000006
+svm,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.890012,0.000484,0.099828,0.009612,0.000058,0.000007
+svm,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.897243,0.004253,0.097957,0.000056,0.000484,0.000006
+svm,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.904685,0.000455,0.093850,0.000493,0.000512,0.000006
+svm,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.895072,0.000436,0.096213,0.008218,0.000056,0.000006
+svm,Clean/Clean (20).jpg,0,0,Clean,Dusty,0.000542,0.107032,0.887096,0.000058,0.000007,0.005265
+svm,Clean/Clean (41).jpg,0,0,Clean,Electrical-damage,0.000053,0.104005,0.010689,0.884625,0.000621,0.000006
+svm,Clean/Clean (44).jpg,0,0,Clean,Clean,0.000007,0.900845,0.092661,0.000058,0.000533,0.005897
+svm,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.893674,0.000489,0.098667,0.000006,0.007106,0.000058
+svm,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.000532,0.102233,0.888509,0.000006,0.000058,0.008661
+svm,Dusty/Dust (40).jpg,0,0,Dusty,Dusty,0.004018,0.101097,0.894303,0.000007,0.000517,0.000059
+svm,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.005057,0.891289,0.103029,0.000054,0.000006,0.000564
+svm,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.010274,0.890413,0.098703,0.000007,0.000056,0.000547
+svm,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.000593,0.091610,0.006727,0.000007,0.000057,0.901006
+knn,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.748689,0.000000,0.251311,0.000000,0.000000,0.000000
+knn,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.520563,0.000000,0.237935,0.241502,0.000000,0.000000
+knn,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.748689,0.000000,0.251311,0.000000,0.000000,0.000000
+knn,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,1.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+knn,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.754976,0.000000,0.245024,0.000000,0.000000,0.000000
+knn,Clean/Clean (20).jpg,0,0,Clean,Dusty,0.242285,0.262060,0.495655,0.000000,0.000000,0.000000
+knn,Clean/Clean (41).jpg,0,0,Clean,Clean,0.000000,0.763934,0.000000,0.236066,0.000000,0.000000
+knn,Clean/Clean (44).jpg,0,0,Clean,Dusty,0.000000,0.250901,0.749099,0.000000,0.000000,0.000000
+knn,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,1.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+knn,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.000000,0.245648,0.513055,0.000000,0.000000,0.241297
+knn,Dusty/Dust (40).jpg,0,0,Dusty,Clean,0.000000,0.767582,0.000000,0.000000,0.232418,0.000000
+knn,Dusty/Dust (77).jpg,0,0,Dusty,Dusty,0.000000,0.000000,1.000000,0.000000,0.000000,0.000000
+knn,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.000000,0.506043,0.493957,0.000000,0.000000,0.000000
+knn,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.000000,0.000000,0.000000,0.000000,0.000000,1.000000
+dtree,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.745763,0.000000,0.254237,0.000000,0.000000,0.000000
+dtree,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.745763,0.000000,0.254237,0.000000,0.000000,0.000000
+dtree,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.745763,0.000000,0.254237,0.000000,0.000000,0.000000
+dtree,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.761905,0.000000,0.238095,0.000000,0.000000,0.000000
+dtree,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.905660,0.000000,0.094340,0.000000,0.000000,0.000000
+dtree,Clean/Clean (20).jpg,0,0,Clean,Dusty,0.042553,0.000000,0.957447,0.000000,0.000000,0.000000
+dtree,Clean/Clean (41).jpg,0,0,Clean,Electrical-damage,0.015634,0.028477,0.000000,0.955889,0.000000,0.000000
+dtree,Clean/Clean (44).jpg,0,0,Clean,Clean,0.000000,0.795322,0.204678,0.000000,0.000000,0.000000
+dtree,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.761905,0.000000,0.238095,0.000000,0.000000,0.000000
+dtree,Dusty/Dust (33).jpg,0,0,Dusty,Snow-Covered,0.000000,0.202279,0.000000,0.000000,0.000000,0.797721
+dtree,Dusty/Dust (40).jpg,0,0,Dusty,Clean,0.000000,0.900662,0.099338,0.000000,0.000000,0.000000
+dtree,Dusty/Dust (77).jpg,0,0,Dusty,Dusty,0.000000,0.267016,0.732984,0.000000,0.000000,0.000000
+dtree,Dusty/Dust (79).jpg,0,0,Dusty,Dusty,0.000000,0.267016,0.732984,0.000000,0.000000,0.000000
+dtree,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.000000,0.022533,0.000000,0.000000,0.000000,0.977467
+mlp,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,1.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+mlp,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.990537,0.000000,0.008895,0.000550,0.000005,0.000014
+mlp,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,1.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+mlp,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,1.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+mlp,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.999999,0.000000,0.000000,0.000001,0.000000,0.000000
+mlp,Clean/Clean (20).jpg,0,0,Clean,Clean,0.000002,0.639675,0.357357,0.000020,0.000902,0.002044
+mlp,Clean/Clean (41).jpg,0,0,Clean,Electrical-damage,0.000000,0.035427,0.000291,0.962410,0.001834,0.000038
+mlp,Clean/Clean (44).jpg,0,0,Clean,Clean,0.000000,0.999668,0.000012,0.000131,0.000030,0.000160
+mlp,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.999984,0.000000,0.000006,0.000000,0.000009,0.000000
+mlp,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.000002,0.013354,0.935204,0.000010,0.007669,0.043761
+mlp,Dusty/Dust (40).jpg,0,0,Dusty,Clean,0.000000,0.911854,0.088128,0.000003,0.000010,0.000006
+mlp,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.000000,0.841043,0.158883,0.000024,0.000002,0.000048
+mlp,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.000133,0.999732,0.000127,0.000003,0.000003,0.000002
+mlp,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.000000,0.000000,0.000000,0.000001,0.000001,0.999997
+cnn,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.950815,0.011973,0.008577,0.009729,0.007126,0.011779
+cnn,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.898349,0.022042,0.036168,0.015230,0.011209,0.017000
+cnn,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.950815,0.011973,0.008577,0.009729,0.007126,0.011779
+cnn,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.949359,0.011137,0.008146,0.011927,0.009378,0.010054
+cnn,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.898811,0.017884,0.018097,0.036356,0.016487,0.012364
+cnn,Clean/Clean (20).jpg,0,0,Clean,Clean,0.022185,0.498663,0.338521,0.029006,0.030283,0.081342
+cnn,Clean/Clean (41).jpg,0,0,Clean,Clean,0.016439,0.913318,0.017470,0.028872,0.008940,0.014962
+cnn,Clean/Clean (44).jpg,0,0,Clean,Clean,0.017431,0.902976,0.012476,0.017300,0.013401,0.036416
+cnn,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.870099,0.031382,0.045542,0.023427,0.017198,0.012352
+cnn,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.009090,0.161015,0.755965,0.023712,0.030691,0.019526
+cnn,Dusty/Dust (40).jpg,0,0,Dusty,Clean,0.009086,0.584121,0.241995,0.041003,0.040520,0.083274
+cnn,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.009806,0.857552,0.078924,0.015607,0.025547,0.012564
+cnn,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.028615,0.801177,0.103636,0.023390,0.018547,0.024635
+cnn,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.017859,0.016739,0.016253,0.016891,0.011499,0.920760
+cnn-seed1,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.949801,0.011787,0.009424,0.013068,0.006789,0.009130
+cnn-seed1,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.796688,0.033556,0.042927,0.068214,0.020803,0.037812
+cnn-seed1,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.949801,0.011787,0.009424,0.013068,0.006789,0.009130
+cnn-seed1,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.944408,0.012931,0.007836,0.015556,0.008849,0.010421
+cnn-seed1,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.855213,0.030123,0.020059,0.056932,0.019102,0.018571
+cnn-seed1,Clean/Clean (20).jpg,0,0,Clean,Clean,0.018899,0.504185,0.363998,0.031376,0.036407,0.045135
+cnn-seed1,Clean/Clean (41).jpg,0,0,Clean,Clean,0.036157,0.755862,0.026318,0.141458,0.022443,0.017762
+cnn-seed1,Clean/Clean (44).jpg,0,0,Clean,Clean,0.008324,0.912964,0.015000,0.012164,0.019388,0.032160
+cnn-seed1,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.823784,0.041791,0.046046,0.030538,0.031904,0.025938
+cnn-seed1,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.007902,0.033563,0.882464,0.041526,0.019175,0.015370
+cnn-seed1,Dusty/Dust (40).jpg,0,0,Dusty,Dusty,0.005407,0.219508,0.462034,0.178219,0.099118,0.035713
+cnn-seed1,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.009659,0.903735,0.044000,0.013029,0.016070,0.013507
+cnn-seed1,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.031088,0.827019,0.101413,0.014413,0.010416,0.015651
+cnn-seed1,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.014610,0.014148,0.013482,0.015355,0.012016,0.930389
+cnn-seed2,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.928054,0.017485,0.011737,0.017316,0.008467,0.016942
+cnn-seed2,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.856996,0.022647,0.064404,0.026078,0.007044,0.022831
+cnn-seed2,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.928054,0.017485,0.011737,0.017316,0.008467,0.016942
+cnn-seed2,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.924209,0.019585,0.009471,0.020387,0.010691,0.015657
+cnn-seed2,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.915403,0.016166,0.010591,0.034757,0.008514,0.014570
+cnn-seed2,Clean/Clean (20).jpg,0,0,Clean,Clean,0.023942,0.690440,0.151896,0.051752,0.023844,0.058127
+cnn-seed2,Clean/Clean (41).jpg,0,0,Clean,Clean,0.033313,0.712117,0.052884,0.135443,0.034345,0.031899
+cnn-seed2,Clean/Clean (44).jpg,0,0,Clean,Clean,0.017458,0.723123,0.036201,0.027335,0.028751,0.167131
+cnn-seed2,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.867890,0.047715,0.026867,0.020727,0.012357,0.024444
+cnn-seed2,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.013963,0.107809,0.798241,0.030373,0.028991,0.020623
+cnn-seed2,Dusty/Dust (40).jpg,0,0,Dusty,Dusty,0.035857,0.197139,0.551529,0.064847,0.060926,0.089703
+cnn-seed2,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.010937,0.867949,0.067946,0.016736,0.019550,0.016882
+cnn-seed2,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.022430,0.824875,0.094041,0.024388,0.015481,0.018786
+cnn-seed2,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.018840,0.026780,0.021370,0.024342,0.012510,0.896159
+ens-cnn-mlp,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.992824,0.001405,0.001722,0.001435,0.000937,0.001676
+ens-cnn-mlp,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.889658,0.004028,0.070581,0.023634,0.004687,0.007412
+ens-cnn-mlp,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.992824,0.001405,0.001722,0.001435,0.000937,0.001676
+ens-cnn-mlp,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.991935,0.001241,0.001890,0.001785,0.001331,0.001818
+ens-cnn-mlp,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.979816,0.002464,0.004103,0.008407,0.002690,0.002519
+ens-cnn-mlp,Clean/Clean (20).jpg,0,0,Clean,Clean,0.006177,0.537165,0.369144,0.010515,0.025744,0.051256
+ens-cnn-mlp,Clean/Clean (41).jpg,0,0,Clean,Clean,0.002267,0.584892,0.017158,0.355733,0.031387,0.008563
+ens-cnn-mlp,Clean/Clean (44).jpg,0,0,Clean,Clean,0.002487,0.943423,0.006961,0.016255,0.009476,0.021397
+ens-cnn-mlp,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.966707,0.005492,0.013422,0.003801,0.007686,0.002891
+ens-cnn-mlp,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.003060,0.110663,0.733091,0.007454,0.051742,0.093989
+ens-cnn-mlp,Dusty/Dust (40).jpg,0,0,Dusty,Clean,0.001390,0.698474,0.246414,0.011969,0.013432,0.028320
+ens-cnn-mlp,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.002178,0.790824,0.184928,0.007429,0.006029,0.008611
+ens-cnn-mlp,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.019222,0.917969,0.042598,0.007215,0.005917,0.007080
+ens-cnn-mlp,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.002862,0.003218,0.002285,0.004352,0.003889,0.983394
+ens-cnn-mlp-logreg,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.994547,0.000947,0.001654,0.001008,0.000681,0.001163
+ens-cnn-mlp-logreg,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.892460,0.002785,0.071781,0.023366,0.003807,0.005802
+ens-cnn-mlp-logreg,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.994547,0.000947,0.001654,0.001008,0.000681,0.001163
+ens-cnn-mlp-logreg,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.994488,0.000828,0.001308,0.001224,0.000923,0.001229
+ens-cnn-mlp-logreg,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.986033,0.001643,0.002903,0.005901,0.001811,0.001708
+ens-cnn-mlp-logreg,Clean/Clean (20).jpg,0,0,Clean,Clean,0.004847,0.565927,0.356007,0.008094,0.018648,0.046477
+ens-cnn-mlp-logreg,Clean/Clean (41).jpg,0,0,Clean,Electrical-damage,0.001519,0.423799,0.014546,0.530186,0.023960,0.005990
+ens-cnn-mlp-logreg,Clean/Clean (44).jpg,0,0,Clean,Clean,0.001661,0.960070,0.004834,0.010987,0.006784,0.015664
+ens-cnn-mlp-logreg,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.970542,0.003713,0.012064,0.002696,0.008198,0.002786
+ens-cnn-mlp-logreg,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.002168,0.091809,0.785028,0.005811,0.037473,0.077711
+ens-cnn-mlp-logreg,Dusty/Dust (40).jpg,0,0,Dusty,Clean,0.000945,0.503473,0.457180,0.008167,0.010625,0.019610
+ens-cnn-mlp-logreg,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.001730,0.809590,0.170842,0.005437,0.004256,0.008146
+ens-cnn-mlp-logreg,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.028286,0.907698,0.044647,0.006247,0.005073,0.008049
+ens-cnn-mlp-logreg,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.001931,0.002318,0.001550,0.002962,0.002698,0.988541
+cnn-x3,Bird-drop/Bird (117).jpg,0,0,Bird-drop,Bird-drop,0.942890,0.013748,0.009913,0.013371,0.007461,0.012617
+cnn-x3,Bird-drop/Bird (177).jpg,0,0,Bird-drop,Bird-drop,0.850678,0.026082,0.047833,0.036507,0.013019,0.025881
+cnn-x3,Bird-drop/Bird (77).jpg,0,0,Bird-drop,Bird-drop,0.942890,0.013748,0.009913,0.013371,0.007461,0.012617
+cnn-x3,Bird-drop/New/13.JPG,0,0,Bird-drop,Bird-drop,0.939325,0.014551,0.008484,0.015957,0.009639,0.012044
+cnn-x3,Bird-drop/New/14.JPG,0,0,Bird-drop,Bird-drop,0.889809,0.021391,0.016249,0.042682,0.014701,0.015168
+cnn-x3,Clean/Clean (20).jpg,0,0,Clean,Clean,0.021675,0.564429,0.284805,0.037378,0.030178,0.061535
+cnn-x3,Clean/Clean (41).jpg,0,0,Clean,Clean,0.028636,0.793766,0.032224,0.101924,0.021909,0.021541
+cnn-x3,Clean/Clean (44).jpg,0,0,Clean,Clean,0.014405,0.846354,0.021225,0.018933,0.020513,0.078569
+cnn-x3,Dusty/Dust (18).jpg,0,0,Dusty,Bird-drop,0.853924,0.040296,0.039485,0.024897,0.020486,0.020911
+cnn-x3,Dusty/Dust (33).jpg,0,0,Dusty,Dusty,0.010318,0.100796,0.812224,0.031870,0.026286,0.018506
+cnn-x3,Dusty/Dust (40).jpg,0,0,Dusty,Dusty,0.016783,0.333589,0.418519,0.094690,0.066855,0.069564
+cnn-x3,Dusty/Dust (77).jpg,0,0,Dusty,Clean,0.010134,0.876412,0.063623,0.015124,0.020389,0.014318
+cnn-x3,Dusty/Dust (79).jpg,0,0,Dusty,Clean,0.027378,0.817690,0.099697,0.020730,0.014814,0.019691
+cnn-x3,Snow-Covered/Snow (80).jpg,0,0,Snow-Covered,Snow-Covered,0.017103,0.019222,0.017035,0.018863,0.012008,0.915769

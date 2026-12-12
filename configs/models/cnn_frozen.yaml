@@ -1,0 +1,135 @@
+model_id: cnn
+algorithm: cnn
+config:
+  backbone: convnext_tiny
+  n_classes: 6
+  img_size: 224
+  epochs: 30
+  batch: 16
+  lr: 0.0001
+  head_lr_mult: 10.0
+  weight_decay: 0.05
+  warmup_epochs: 1
+  final_lr_frac: 0.01
+  label_smoothing: 0.1
+  drop_path: 0.1
+  drop_rate: null
+  freeze: false
+  layer_decay: null
+  class_weight: null
+  aug:
+    hflip: 0.5
+    ratio:
+    - 0.75
+    - 1.3333333
+    scale:
+    - 0.4
+    - 1.0
+  threads: 2
+config_hash: 4c89d4aafbdab046
+eval_variant:
+  name: V6
+  views: &id001
+  - centre-x1.15
+  - centre-flip-x1.15
+final_seeds:
+  cnn: 20261215
+  cnn-seed1: 20261216
+  cnn-seed2: 20261217
+repeats:
+- 0
+- 1
+- 2
+- 3
+- 4
+evidence:
+  acc_mean: 0.8932821497120921
+  acc_sd: 0.008432200628210693
+  bacc_mean: 0.8874283757238995
+  f1_mean: 0.8907543298421448
+  compare_variant_acc: 0.8932821497120921
+  tta:
+    chosen: V6
+    views: *id001
+    decision:
+      chosen: V6
+      best: V8
+      tie_set:
+      - V1
+      - V2
+      - V3
+      - V4
+      - V5
+      - V6
+      - V7
+      - V8
+      windows:
+        V1:
+        - 0.003458
+        - 0.009419
+        V2:
+        - 0.006527
+        - 0.009291
+        V3:
+        - 0.001154
+        - 0.008611
+        V4:
+        - 0.007293
+        - 0.008995
+        V5:
+        - 0.001916
+        - 0.00471
+        V6:
+        - 0.001158
+        - 0.009116
+        V7:
+        - 0.006147
+        - 0.008029
+        V8:
+        - 0.0
+        - 0.0
+    acc:
+      V1: 0.890978886756238
+      V2: 0.8879078694817659
+      V3: 0.8932821497120921
+      V4: 0.8871401151631477
+      V5: 0.8925143953934741
+      V6: 0.8932821497120921
+      V7: 0.8882917466410749
+      V8: 0.8944337811900193
+    bacc:
+      V1: 0.8808191248453914
+      V2: 0.8781403436096454
+      V3: 0.885034219333891
+      V4: 0.8794183548141273
+      V5: 0.8818531099739129
+      V6: 0.8874283757238995
+      V7: 0.8772373283387978
+      V8: 0.8847481396808785
+  c1: convnext_tiny
+  c2_levels:
+    aug: null
+    class_weight: null
+    degrade: null
+    epochs: 30
+    freeze: null
+    img_size: null
+    layer_decay: null
+    lr_mult: null
+  c3:
+    best: 4c89d4aafbdab046
+    chosen: 4c89d4aafbdab046
+    tie_set:
+    - 4c89d4aafbdab046
+    - 66fd5610488d703e
+    windows:
+      4c89d4aafbdab046:
+      - 0.0
+      - 0.0
+      66fd5610488d703e:
+      - 0.006223
+      - 0.009995
+code_stamp: 47c5d100c1a0d1b3
+frozen:
+  date: '2026-12-01'
+  git_commit: a8da90d

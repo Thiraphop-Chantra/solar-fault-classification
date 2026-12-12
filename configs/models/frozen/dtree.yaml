@@ -1,0 +1,33 @@
+model_id: dtree
+algorithm: dtree
+track: own
+aliases:
+- dtree-common
+feature_key: dinov3_vitb16@512/centre/cls+mean/flip
+feature:
+  kind: backbone
+  backbone: dinov3_vitb16
+  img_size: 512
+  view: centre
+  pooling: cls+mean
+  flip: true
+config:
+  algorithm: dtree
+  feature: dinov3_vitb16@512/centre/cls+mean/flip
+  prep: std+pca16
+  criterion: entropy
+  ccp_alpha: 0.0177828
+  class_weight: balanced
+prob_quality: model
+evidence:
+  acc_mean: 0.6813819577735124
+  acc_sd: 0.02238369249460767
+  bacc_mean: 0.6795691326320497
+  f1_mean: 0.6753927766799243
+  trial_hash: 901acc28ec276e1d
+  best_hash: da8f427107376fc1
+  best_acc_mean: 0.6971209213051823
+  tie_set_size: 165
+frozen:
+  date: '2026-11-29'
+  git_commit: d53540f

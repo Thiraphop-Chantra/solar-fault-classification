@@ -1,0 +1,8 @@
+source,same_photo,same_scene,unsure,different,total
+A: every pair matching review_all,198,45,25,143,411
+B1: by global cosine,0,4,19,172,195
+B2: by crop score,0,0,0,60,60
+B3: by SIFT inliers,1,7,0,172,180
+B4: nearest neighbours,0,8,11,358,377
+second look (full resolution / group sheets),0,1,5,3,9
+all,199,65,60,908,1232

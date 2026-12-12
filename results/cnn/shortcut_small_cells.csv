@@ -1,0 +1,4 @@
+attribute,level,label,cell,relpath,true,rate,predictions,model_id
+flag_snow_in_scene,True,Snow-Covered,false_with,Clean/Clean (189).jpg,Clean,0.0,Clean;Clean;Clean;Clean;Clean,cnn
+flag_text,True,Dusty,false_with,Electrical-damage/Electrical (2).png,Electrical-damage,0.0,Electrical-damage;Electrical-damage;Electrical-damage;Electrical-damage;Electrical-damage,cnn
+flag_text,True,Dusty,false_with,Physical-Damage/Physical (46).jpg,Physical-Damage,0.0,Physical-Damage;Physical-Damage;Physical-Damage;Physical-Damage;Physical-Damage,cnn

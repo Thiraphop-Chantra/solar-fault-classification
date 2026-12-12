@@ -1,0 +1,8 @@
+relpath,content_id,label,logreg_pred,knn_pred,p_label_logreg,p_label_knn
+Bird-drop/Bird (63).jpg,BD-043,Bird-drop,Dusty,Dusty,0.0812,0.0
+Dusty/Dust (101).jpg,DU-097,Clean,Dusty,Dusty,0.0006,0.0
+Dusty/Dust (13).jpg,DU-013,Dusty,Clean,Clean,0.0017,0.0388
+Dusty/Dust (19).jpg,DU-019,Dusty,Clean,Clean,0.0014,0.0
+Electrical-damage/Electrical (31).jpg,EL-033,Electrical-damage,Physical-Damage,Physical-Damage,0.0041,0.0
+Electrical-damage/Electrical (97).jpg,EL-090,Electrical-damage,Physical-Damage,Physical-Damage,0.0146,0.0
+Physical-Damage/Physical (54).jpg,PH-051,Physical-Damage,Dusty,Dusty,0.0921,0.0

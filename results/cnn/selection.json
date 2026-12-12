@@ -1,0 +1,135 @@
+{
+ "C1": {
+  "backbone": "convnext_tiny",
+  "best": "66fd5610488d703e",
+  "chosen": "66fd5610488d703e",
+  "tie_set": [
+   "66fd5610488d703e"
+  ],
+  "windows": {
+   "25f3631247fbca4a": [
+    0.272692,
+    0.032282
+   ],
+   "3515866f9142df6e": [
+    0.03456,
+    0.028343
+   ],
+   "66fd5610488d703e": [
+    0.0,
+    0.0
+   ],
+   "7d86de24275624c2": [
+    0.120934,
+    0.020738
+   ],
+   "8d7ab1235297a673": [
+    0.061447,
+    0.014181
+   ]
+  }
+ },
+ "C2": {
+  "backbone": "convnext_tiny",
+  "chosen_levels": {
+   "aug": null,
+   "class_weight": null,
+   "degrade": null,
+   "epochs": 30,
+   "freeze": null,
+   "img_size": null,
+   "layer_decay": null,
+   "lr_mult": null
+  },
+  "combined": "4c89d4aafbdab046",
+  "finalists": [
+   "4c89d4aafbdab046",
+   "66fd5610488d703e"
+  ],
+  "lr_edge": null,
+  "pool": [
+   "2415aa35606a2db5",
+   "4c89d4aafbdab046",
+   "66fd5610488d703e",
+   "7515243f3456eb70",
+   "85414d80e8ebb940",
+   "a5a41bbd43d648de",
+   "aaa4cdb47852c33e",
+   "c457d6de866bebc8",
+   "f490b54a24324c6f",
+   "fb81d6ef2236e6e7"
+  ]
+ },
+ "C3": {
+  "decision": {
+   "best": "4c89d4aafbdab046",
+   "chosen": "4c89d4aafbdab046",
+   "tie_set": [
+    "4c89d4aafbdab046",
+    "66fd5610488d703e"
+   ],
+   "windows": {
+    "4c89d4aafbdab046": [
+     0.0,
+     0.0
+    ],
+    "66fd5610488d703e": [
+     0.006223,
+     0.009995
+    ]
+   }
+  },
+  "finalists": [
+   "4c89d4aafbdab046",
+   "66fd5610488d703e"
+  ],
+  "pairs_run": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "winner": "4c89d4aafbdab046",
+  "winner_repeats": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "budget": {
+  "available_hours": 19.847305108380347,
+  "cost_hours_per_repeat": [
+   2.3993266581091115,
+   1.3975108891773722
+  ],
+  "fresh_repeats_both": 4,
+  "planned_at": "2026-11-30T18:03:33+00:00",
+  "reserve_hours": 7.257963140780063,
+  "used_hours": 20.89473175083959
+ },
+ "seeds": {
+  "per_seed": [
+   {
+    "acc": 0.9117082533589251,
+    "bacc": 0.9023694908529262,
+    "base_seed": 20261215
+   },
+   {
+    "acc": 0.8886756238003839,
+    "bacc": 0.8806315317083097,
+    "base_seed": 20261216
+   },
+   {
+    "acc": 0.9078694817658349,
+    "bacc": 0.899506174473743,
+    "base_seed": 20261217
+   }
+  ],
+  "repeats": [
+   0
+  ],
+  "winner": "4c89d4aafbdab046"
+ }
+}

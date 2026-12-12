@@ -1,0 +1,9 @@
+pair_id,verdict,test_relpath,test_id,train_relpath,train_id
+P0221,unsure,Dusty/Dust (99).jpg,DU-095,Dusty/Dust (95).jpg,DU-091
+P0358,same_scene,Electrical-damage/Electrical (35).jpg,EL-037,Electrical-damage/Electrical (38).jpg,EL-040
+P0413,same_scene,Dusty/Dust (94).jpg,DU-090,Dusty/Dust (92).jpg,DU-088
+P0475,same_scene,Electrical-damage/Electrical (35).jpg,EL-037,Electrical-damage/Electrical (38).jpg,EL-040
+P0483,same_scene,Dusty/Dust (147).jpg,DU-143,Dusty/Dust (149).jpg,DU-145
+P0611,same_scene,Dusty/Dust (99).jpg,DU-095,Dusty/Dust (101).jpg,DU-097
+E0020,same_scene,Dusty/Dust (99).jpg,DU-095,Dusty/Dust (100).jpg,DU-096
+E0267,unsure,Clean/Clean (93).jpg,CL-090,Dusty/Dust (110).jpg,DU-106

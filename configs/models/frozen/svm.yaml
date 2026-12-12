@@ -1,0 +1,34 @@
+model_id: svm
+algorithm: svm
+track: own
+aliases:
+- svm-common
+feature_key: dinov3_vitb16@512/centre/cls+mean/flip
+feature:
+  kind: backbone
+  backbone: dinov3_vitb16
+  img_size: 512
+  view: centre
+  pooling: cls+mean
+  flip: true
+config:
+  algorithm: svm
+  feature: dinov3_vitb16@512/centre/cls+mean/flip
+  prep: std
+  kernel: rbf
+  C: 316.228
+  gamma_mult: 0.01
+  class_weight: null
+prob_quality: vote-based
+evidence:
+  acc_mean: 0.8928982725527831
+  acc_sd: 0.005326079433977567
+  bacc_mean: 0.8857335382262617
+  f1_mean: 0.8923794927919438
+  trial_hash: 35ec5d81e915dfc4
+  best_hash: 4152c3f9e0d1e44d
+  best_acc_mean: 0.8936660268714013
+  tie_set_size: 100
+frozen:
+  date: '2026-11-29'
+  git_commit: d53540f

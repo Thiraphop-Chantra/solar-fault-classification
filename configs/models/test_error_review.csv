@@ -1,0 +1,49 @@
+relpath,cause,note
+Bird-drop/Bird (93).jpg,view_scale,BD-064: roof scene: many small droppings merge into a speckled dirty film at this distance; all 11 models say Dusty
+Bird-drop/Bird (95).jpg,look_alike,BD-066: white dropping streaks running down the panels look like dust streaks; all 11 models say Dusty
+Dusty/Dust (178).jpg,multi_condition,DU-172: round grey-green splotches that look like droppings on a light dust film (S1 kept Dusty without a multi tag)
+Electrical-damage/Electrical (72).jpg,look_alike,"EL-071: fire-burnt, melted panels; the white ash reads as snow (CNN, default) or droppings (S2 models); 300 px picture"
+Dusty/Dust (63).jpg,multi_condition,DU-060: clear droppings on a dusty array (S1 tag multi); models name Bird-drop
+Clean/Clean (110).jpg,dust_boundary,"CL-107: pale haze on the far panels (S1 judged it reflection); most models say Dusty, the CNN Bird-drop for two white specks"
+Dusty/Dust (9).jpg,look_alike,DU-009: lichen and moss along the edge; pale lichen spots look like droppings (lichen is outside the six classes)
+Electrical-damage/Electrical (1).png,look_alike,EL-002: small brown burn spot among pale blue reflections on polycrystalline cells; the reflections look like droppings (400x288)
+Electrical-damage/Electrical (54).jpg,label_debatable,"EL-054: composite: only the right half shows the browned backsheet; the left half is a dusty panel, which S1 rule R3 would not keep"
+Clean/Clean (59).jpg,low_quality,"CL-058: small (262x337) product photo on white; models split four ways; S4 re-check with the map placed on the centre square the CNN scored: the peak is on the panel's top corners, not on the white background"
+Clean/Clean (45).jpg,closeup_framing,"CL-044: frontal studio shot filled with cells (S1 framing module); S2 models say Clean; S4 re-check with the map placed on the centre square the CNN scored: the peak is on the right frame edge and the hand holding the panel, not on the cell grid"
+Clean/Clean (93).jpg,look_alike,"CL-090: cloud reflections on glossy panels; CNN says Dusty, MLP Electrical-damage; default right"
+Electrical-damage/Electrical (46).jpg,look_alike,EL-046: fire-burnt array; white debris reads as droppings to the CNN and k-NN; default right
+Clean/Clean (91).jpg,look_alike,"CL-088: reflections of trees on glossy panels read as a dusty film (LR, MLP, k-NN, DT)"
+Bird-drop/Bird (72).jpg,look_alike,BD-050: dropping streaks read as dust by CNN seeds 2 and 3 and their mean; the watermark is not involved
+Clean/Clean (88).jpg,look_alike,"CL-086: sun glare read as haze (k-NN, DT)"
+Electrical-damage/Electrical (89).jpg,look_alike,"EL-084: brown burnt blob in a close-up read as a dropping (MLP, LR)"
+Bird-drop/Bird (189).jpg,multi_condition,"BD-137: clear dropping on a visibly dirty, speckled panel (no S1 multi tag); k-NN and DT say Dusty"
+Clean/Clean (57).jpg,closeup_framing,CL-056: small frontal product photo filled with cells (S1 framing module); the CNN map is on the cells
+Dusty/Dust (22).jpg,look_alike,DU-022: uniform pale dust film read as Clean (k-NN) and Snow (DT)
+Electrical-damage/Electrical (43).jpg,look_alike,"EL-045: fine, slightly blurred cell texture read as a dust film (MLP, k-NN); the small burn spot is visible"
+Electrical-damage/Electrical (48).jpg,view_scale,EL-048: two small orange hot spots in a small (272x204) picture; k-NN and DT say Clean
+Physical-Damage/Physical (66).jpg,look_alike,"PH-062: white shattered-glass crater read as a dropping (k-NN, DT)"
+Snow-Covered/Snow (27).jpg,view_scale,"SN-027: snow only along the lower edge of the panels, most of the surface clear (MLP, LR say Clean)"
+Snow-Covered/Snow (121).jpg,look_alike,"SN-111: patchy white snow clumps read as droppings (k-NN, DT)"
+Bird-drop/New/9.JPG,unclear,BD-151: clear droppings; only the decision tree says Clean
+Clean/Clean (78).jpg,unclear,CL-077: clean panel; only the decision tree says Bird-drop (one small glare patch)
+Clean/Clean (89).jpg,look_alike,CL-087: strong reflections across glossy panels; only the decision tree says Dusty
+Clean/Clean (116).jpg,unclear,CL-113: clean array under a blue sky; only the decision tree says Snow
+Clean/Clean (127).jpg,unclear,CL-124: clean array; only the decision tree says Dusty
+Clean/Clean (182).jpg,look_alike,CL-175: bright sheen on clean panels (300x225); one CNN seed says Dusty (0.66)
+Clean/Clean (192).jpg,unclear,CL-184: clean array; only the decision tree says Dusty
+Dusty/Dust (5).jpg,low_quality,DU-005: tiny picture (165x220); only the decision tree says Bird-drop
+Dusty/Dust (31).jpg,unclear,DU-029: clearly speckled dust film; only the decision tree says Clean
+Dusty/Dust (38).jpg,look_alike,DU-035: heavy blotchy dust read as droppings (decision tree)
+Dusty/Dust (44).jpg,dust_boundary,DU-041: light streaky film; k-NN says Clean
+Dusty/Dust (45).jpg,dust_boundary,DU-042: light even film seen from above; k-NN says Clean
+Dusty/Dust (56).jpg,look_alike,DU-053: small debris clumps in heavy dust read as droppings (decision tree)
+Dusty/Dust (58).jpg,look_alike,DU-055: a white spot in heavy dust read as an impact (decision tree says Physical-Damage)
+Dusty/Dust (93).jpg,dust_boundary,DU-089: light film in a wide view; the decision tree says Clean
+Dusty/Dust (96).jpg,unclear,"DU-092: clear dust; only the decision tree says Bird-drop, no droppings visible"
+Dusty/Dust (104).jpg,dust_boundary,"DU-100: light film on glossy panels; one CNN seed says Clean (0.52); same roof as CL-088, both in test"
+Electrical-damage/Electrical (6).jpg,look_alike,EL-009: whitish melted or delaminated spots read as droppings (decision tree)
+Electrical-damage/Electrical (35).jpg,look_alike,EL-037: brown burn discoloration read as dirt (decision tree says Dusty)
+Physical-Damage/Physical (2).jpg,look_alike,PH-002: white impact craters read as droppings (k-NN)
+Physical-Damage/Physical (20).jpg,look_alike,"PH-019: fine crack lines across the cells, like snail trails, read as Electrical-damage (k-NN)"
+Snow-Covered/Snow (23).jpg,view_scale,SN-023: snow only on the panel edges and around the array; the decision tree says Clean
+Snow-Covered/Snow (36).JPG,look_alike,SN-036: white snow patches at the panel corners read as droppings (decision tree)

@@ -1,0 +1,197 @@
+created: '2026-12-02'
+git_commit: '7059321'
+default_model: ens-cnn-mlp
+main_nn_model: mlp
+fingerprint_images: 521
+ensembles:
+  ens-cnn-mlp:
+    members: &id001
+    - cnn
+    - mlp
+    cv_temperatures:
+      cnn:
+      - 0.7435177559096118
+      - 0.7381104154782515
+      - 0.7423536203075316
+      - 0.7346792184620902
+      - 0.7397153838959372
+      mlp:
+      - 2.559673872306798
+      - 2.5913900141901642
+      - 2.567484931991675
+      - 2.540996015187423
+      - 2.546740643082641
+    deploy_temperatures: &id002
+      cnn: 0.7396861358234726
+      mlp: 2.56132491515713
+  ens-cnn-mlp-logreg:
+    members: &id003
+    - cnn
+    - mlp
+    - logreg
+    cv_temperatures:
+      cnn:
+      - 0.7435177559096118
+      - 0.7381104154782515
+      - 0.7423536203075316
+      - 0.7346792184620902
+      - 0.7397153838959372
+      mlp:
+      - 2.559673872306798
+      - 2.5913900141901642
+      - 2.567484931991675
+      - 2.540996015187423
+      - 2.546740643082641
+      logreg:
+      - 1.4775926430085136
+      - 1.4872974115877726
+      - 1.4749439993111066
+      - 1.4709248225046532
+      - 1.4727897370466734
+    deploy_temperatures: &id004
+      cnn: 0.7396861358234726
+      mlp: 2.56132491515713
+      logreg: 1.476735801808822
+models:
+  logreg:
+    files:
+    - path: models/trained/classical/logreg/model.skops
+      bytes: 96822
+      sha256: 376d208b3d6afaefb26a0eadcd71ac106ca920eb04dd1afb97942112630d7167
+      content_sha256: aad9768d90a44d691651a6c565f030d4c1b235487c8e003e8bf12acd28370ff0
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    fingerprint: db202bee4c1aa5dbacf2f6499b6cd96701c161f792f6978eab8c0c99511df1c3
+  svm:
+    files:
+    - path: models/trained/classical/svm/model.skops
+      bytes: 4296682
+      sha256: 0a8d99646d62b880e3513aed77a155f7de29bb22fdd5ab73b4d19e6016146c83
+      content_sha256: 653cf80219dd788501ae3b5df13639b76ace7d61e07f309367fc4d374a2e1903
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    fingerprint: 654f63bcde1f92e8f69661f85252afb4b998b8bd24f99114f654a85126394002
+  knn:
+    files:
+    - path: models/trained/classical/knn/model.skops
+      bytes: 611568
+      sha256: eb22097481f807e81de57c85deccb7ebb97de19d31c11841baa7dc6585b748d1
+      content_sha256: 0fcb0a657e142ba00872a7bcd6221cd96dfec86f22941ef01d8e189c902afc17
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    fingerprint: 0dfb410c5a7535b8d8872148fd3e79f4cf9fe7d6f9d45bed17f83c5f98eaad49
+  dtree:
+    files:
+    - path: models/trained/classical/dtree/model.skops
+      bytes: 189123
+      sha256: ba9841045ffb35a514c2395c5e94a626f5e94ed94b14994ae05a96f98b6f79d9
+      content_sha256: 3cacb8de25b94124e3871d86f45e7bf1798658f8618049ab2a214cf300119f47
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    fingerprint: 4089280f02674ae8b66db0f4ce3db66ff2a72b5f55e41740dc69cbe8761087a6
+  mlp:
+    files:
+    - path: models/trained/classical/mlp/model.skops
+      bytes: 17117168
+      sha256: 3d77f3628d36c69702e7372c5dc6d3e6374affe427f31065ba71abcfaf5db39b
+      content_sha256: 2bccad6931a1425f504bbe814fc4b1869b7a642d33e3bb3d5ec95f39c1f961ea
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    fingerprint: f687445ba8654de29d6f7ab55dd8b208e894a7b7151a84c507310664ad81fe8e
+  cnn:
+    files:
+    - path: models/trained/cnn/cnn/model.safetensors
+      bytes: 111316648
+      sha256: 11a57bd5bc89b4f0edf47a0b1e1dcf5fa3cf98a60ef9378dbbd107b156f529bf
+    - path: models/trained/cnn/cnn/meta.json
+      bytes: 1860
+      sha256: 2e90c06b1053b517e853c14c74f54849d94891c78be112f8d38622f2feae5f96
+    fingerprint: 0c95380b749491bd6dfcc628e5f3de261989f0494a4fa8ac75785a2a59d889d0
+  cnn-seed1:
+    files:
+    - path: models/trained/cnn/cnn-seed1/model.safetensors
+      bytes: 111316648
+      sha256: 4bb3bbbbb6ec33250e243818d9f4577e5cfccb77069250699631369337b23a76
+    - path: models/trained/cnn/cnn-seed1/meta.json
+      bytes: 1866
+      sha256: a31b6c81f11e8ad4b98b37a0f35d9b64160d5e33aa389b320c4fe8cba15963d6
+    fingerprint: 56866eda0b29ffb4a3f008d2a4d733dbcbc29a9eae60c87444cc0ac493b8d633
+  cnn-seed2:
+    files:
+    - path: models/trained/cnn/cnn-seed2/model.safetensors
+      bytes: 111316648
+      sha256: 21bdcb99617ef78a106e84159692d839a76a78bd380cf8869155c5cad40b6eb5
+    - path: models/trained/cnn/cnn-seed2/meta.json
+      bytes: 1870
+      sha256: 349739f89e04d6bccb106dfcd41ecc97940210a3335f01f0a052110588642fe3
+    fingerprint: 79e0e2beea1683ee4b3562c862f1ca2ea52c48b2244096744e1943ec16538b82
+  ens-cnn-mlp:
+    files:
+    - path: models/trained/cnn/cnn/model.safetensors
+      bytes: 111316648
+      sha256: 11a57bd5bc89b4f0edf47a0b1e1dcf5fa3cf98a60ef9378dbbd107b156f529bf
+    - path: models/trained/cnn/cnn/meta.json
+      bytes: 1860
+      sha256: 2e90c06b1053b517e853c14c74f54849d94891c78be112f8d38622f2feae5f96
+    - path: models/trained/classical/mlp/model.skops
+      bytes: 17117168
+      sha256: 3d77f3628d36c69702e7372c5dc6d3e6374affe427f31065ba71abcfaf5db39b
+      content_sha256: 2bccad6931a1425f504bbe814fc4b1869b7a642d33e3bb3d5ec95f39c1f961ea
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    fingerprint: 76c5c6960b86a97aa1f873f8833b2f4d065253b245e69dbff963c0c116ec3b44
+    members: *id001
+    deploy_temperatures: *id002
+  ens-cnn-mlp-logreg:
+    files:
+    - path: models/trained/cnn/cnn/model.safetensors
+      bytes: 111316648
+      sha256: 11a57bd5bc89b4f0edf47a0b1e1dcf5fa3cf98a60ef9378dbbd107b156f529bf
+    - path: models/trained/cnn/cnn/meta.json
+      bytes: 1860
+      sha256: 2e90c06b1053b517e853c14c74f54849d94891c78be112f8d38622f2feae5f96
+    - path: models/trained/classical/mlp/model.skops
+      bytes: 17117168
+      sha256: 3d77f3628d36c69702e7372c5dc6d3e6374affe427f31065ba71abcfaf5db39b
+      content_sha256: 2bccad6931a1425f504bbe814fc4b1869b7a642d33e3bb3d5ec95f39c1f961ea
+    - path: models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors
+      bytes: 342579728
+      sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    - path: models/trained/classical/logreg/model.skops
+      bytes: 96822
+      sha256: 376d208b3d6afaefb26a0eadcd71ac106ca920eb04dd1afb97942112630d7167
+      content_sha256: aad9768d90a44d691651a6c565f030d4c1b235487c8e003e8bf12acd28370ff0
+    fingerprint: 454905fb56426777b15da2a6c385652cae0a89c44f52d1017aa63f8219087f45
+    members: *id003
+    deploy_temperatures: *id004
+extra_files:
+- path: uv.lock
+  bytes: 329067
+  sha256: c4045dbece19dca139e8472c9fb38e848155e537c5089309ec31ce4e46a4580f
+- path: configs/models/cnn.yaml
+  bytes: 5139
+  sha256: 13f59647224da0a48bab30881e9f465ddc991b2e6a741ca7ddb35029d1b6fdc3
+- path: configs/models/cnn_frozen.yaml
+  bytes: 2395
+  sha256: 0f7dcf0c295251039e99e0c506b164f274c72d49ca8b1280ef899f4a234611a0
+- path: configs/models/frozen/logreg.yaml
+  bytes: 683
+  sha256: 3a9ca4c5ce612e3f8630c00fed6ea55172b65ff73c5b1a6db3aee91d53e2263f
+- path: configs/models/frozen/svm.yaml
+  bytes: 711
+  sha256: f1829cab6d3740c147f954fcdd601a374f1f5877a21cf321ade9d24f78bf1432
+- path: configs/models/frozen/knn.yaml
+  bytes: 691
+  sha256: 2fafbec285b8b4768c0cfb7fcdfdb3782b34dc4c8f35c7bbecff2769b3704c79
+- path: configs/models/frozen/dtree.yaml
+  bytes: 721
+  sha256: 6e09d79adad9b89ee9a6ec848c0db09d3f4bc2c2d9365ccee5dedb5052b1510c
+- path: configs/models/frozen/mlp.yaml
+  bytes: 794
+  sha256: ccdde94a3981f66dd2286f8588da7cbd68981a108e2196e369548869dbb131f8

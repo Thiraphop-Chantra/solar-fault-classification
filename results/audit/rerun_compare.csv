@@ -1,0 +1,59 @@
+area,item,status,evidence
+S1,"17 tables written by prepare-data, byte for byte",pass,differing: []
+S1,split fingerprint,pass,78ef0e26dfb7cb09 vs frozen 78ef0e26dfb7cb09
+features,dinov3_vitb16_512_centre_cls_mean_flip-8215da58: 521 rows recomputed from data/raw equal the cache bit for bit,pass,"rows 521/521, max |diff| 0.0"
+features,dinov3_vitb16_512_centre_cls_mean_flip_s160q70-6d7008e2: 521 rows recomputed from data/raw equal the cache bit for bit,pass,"rows 521/521, max |diff| 0.0"
+S2,validation/comparison.csv byte for byte,pass,
+S2,validation/confusion.csv byte for byte,pass,
+S2,validation/error_gallery.csv byte for byte,pass,
+S2,validation/figure_alt_text.json,pass (expected difference),"6 of 6 keys equal; the rest need the search tables (feature/tuning figures), as in D43"
+S2,validation/fold_metrics.csv byte for byte,pass,
+S2,validation/metrics.json equal apart from fit seconds,pass,keys with 'seconds' left out
+S2,validation/metrics_summary.csv byte for byte,pass,
+S2,validation/oof_predictions.csv byte for byte,pass,
+S2,validation/per_class.csv byte for byte,pass,
+S2,validation/robustness.csv byte for byte,pass,
+S2,validation/shortcut_links.csv byte for byte,pass,
+S2,validation/shortcut_small_cells.csv byte for byte,pass,
+S2,"logreg: refit model = frozen model (arrays, normalised schema, predict_proba on 521 pictures)",pass,"arrays equal True (8), schema equal True, probabilities equal True; raw file SHA-256 differ: True (skops names arrays by object id)"
+S2,logreg: meta.json fields that differ,pass,[]
+S2,"svm: refit model = frozen model (arrays, normalised schema, predict_proba on 521 pictures)",pass,"arrays equal True (27), schema equal True, probabilities equal True; raw file SHA-256 differ: True (skops names arrays by object id)"
+S2,svm: meta.json fields that differ,pass,[]
+S2,"knn: refit model = frozen model (arrays, normalised schema, predict_proba on 521 pictures)",pass,"arrays equal True (13), schema equal True, probabilities equal True; raw file SHA-256 differ: True (skops names arrays by object id)"
+S2,knn: meta.json fields that differ,pass,[]
+S2,"dtree: refit model = frozen model (arrays, normalised schema, predict_proba on 521 pictures)",pass,"arrays equal True (15), schema equal True, probabilities equal True; raw file SHA-256 differ: True (skops names arrays by object id)"
+S2,dtree: meta.json fields that differ,pass,[]
+S2,"mlp: refit model = frozen model (arrays, normalised schema, predict_proba on 521 pictures)",pass,"arrays equal True (301), schema equal True, probabilities equal True; raw file SHA-256 differ: True (skops names arrays by object id)"
+S2,mlp: meta.json fields that differ,pass,[]
+CNN,main-seed final fit: SHA-256 of model.safetensors = frozen,pass,11a57bd5bc89b4f0 vs 11a57bd5bc89b4f0
+CNN,main-seed final fit: meta.json identical,pass,differing keys []
+CNN,main-seed final fit: wall time,info,"2.00 h, git 4a1fc84, src diff ''"
+CNN,"fold check r0f0: every array (12-view probabilities, Grad-CAM, masking) and the loss per epoch equal the search record",pass,"arrays True, loss True; other differing meta keys ['eval_seconds', 'fit_seconds', 'img_per_s', 'peak_rss_mb', 'workers']"
+CNN,image-cache-fit: 521 pictures resized again from data/raw have the same pixels as the S3 cache,pass,pixel differences 0; 136 files differ in bytes only through the creation date inside the embedded sRGB profile that Pillow/LittleCMS writes
+CNN,image-cache-fold: 417 pictures resized again from data/raw have the same pixels as the S3 cache,pass,pixel differences 0; 113 files differ in bytes only through the creation date inside the embedded sRGB profile that Pillow/LittleCMS writes
+models,"fingerprints of the retrained models ['logreg', 'svm', 'knn', 'dtree', 'mlp', 'cnn', 'ens-cnn-mlp', 'ens-cnn-mlp-logreg'] on the 521 development pictures (+ CNN SHA-256)",pass,problems []; 50 min; git 7fc8c06 src diff ''
+models,freeze-manifest --verify (all 10 saved models: file hashes and 521-picture fingerprints),pass,manifest verified: 0 mismatches | exit 0 end 02:41:21
+selection,choice.json equal apart from date and the MLP seed spread,pass,"default ens-cnn-mlp, main NN mlp"
+selection,selection/comparison.csv byte for byte,pass,
+selection,selection/confusion.csv byte for byte,pass,
+selection,selection/metrics_summary.csv byte for byte,pass,
+selection,selection/oof_predictions.csv byte for byte,pass,
+selection,selection/per_class.csv byte for byte,pass,
+D43,S3 pipeline check: retrained cnn SHA-256 = frozen,pass,11a57bd5bc89b4f0
+D43,S3 pipeline check: retrained cnn-seed1 SHA-256 = frozen,pass,4bb3bbbbb6ec3325
+D43,S3 pipeline check: retrained cnn-seed2 SHA-256 = frozen,pass,21bdcb99617ef78a
+D43,S3 pipeline check: test/confusion.csv byte for byte,pass,
+D43,S3 pipeline check: test/cost.csv equal apart from seconds and paths,pass,max seconds difference 0.015 s
+D43,S3 pipeline check: test/errors.csv byte for byte,pass,
+D43,S3 pipeline check: test/mcnemar.csv byte for byte,pass,
+D43,S3 pipeline check: test/metrics_summary.csv byte for byte,pass,
+D43,S3 pipeline check: test/original_labels.csv byte for byte,pass,
+D43,S3 pipeline check: test/per_class.csv byte for byte,pass,
+D43,S3 pipeline check: test/predictions.csv byte for byte,pass,
+D43,S3 pipeline check: test/predictions_baselines.csv byte for byte,pass,
+D43,S3 pipeline check: test/predictions_copies.csv byte for byte,pass,
+D43,S3 pipeline check: test/predictions_degraded.csv byte for byte,pass,
+D43,S3 pipeline check: test/predictions_excluded.csv byte for byte,pass,
+D43,S3 pipeline check: test/robustness.csv byte for byte,pass,
+D43,S3 pipeline check: test/shortcut_links.csv byte for byte,pass,
+D43,S3 pipeline check: test/shortcut_small_cells.csv byte for byte,pass,

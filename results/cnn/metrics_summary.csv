@@ -1,0 +1,2 @@
+model_id,variant,repeats,accuracy_mean,balanced_accuracy_mean,macro_f1_mean,accuracy_ci_low,balanced_accuracy_ci_low,macro_f1_ci_low,accuracy_ci_high,balanced_accuracy_ci_high,macro_f1_ci_high,accuracy_sd_repeats,accuracy_sd_folds,log_loss_mean,brier_mean,train_accuracy_mean
+cnn,V6,"[0, 1, 2, 3, 4]",0.8932821497120921,0.8874283757238995,0.8907543298421448,0.8706779073552785,0.8611263879194866,0.865345230749231,0.9157899749373434,0.9117021563843748,0.9135797400923602,0.008432200628210693,0.03049419245091901,0.36818692737957665,0.1642111208954719,1.0

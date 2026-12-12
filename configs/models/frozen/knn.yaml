@@ -1,0 +1,33 @@
+model_id: knn
+algorithm: knn
+track: own
+aliases:
+- knn-common
+feature_key: dinov3_vitb16@512/centre/cls+mean/flip
+feature:
+  kind: backbone
+  backbone: dinov3_vitb16
+  img_size: 512
+  view: centre
+  pooling: cls+mean
+  flip: true
+config:
+  algorithm: knn
+  feature: dinov3_vitb16@512/centre/cls+mean/flip
+  prep: std+pca64
+  metric: euclidean
+  k: 4
+  weights: distance
+prob_quality: model
+evidence:
+  acc_mean: 0.8019193857965451
+  acc_sd: 0.007725378809020417
+  bacc_mean: 0.7955783860368956
+  f1_mean: 0.8013063074779344
+  trial_hash: bdb3dafd1b1b0243
+  best_hash: bdb3dafd1b1b0243
+  best_acc_mean: 0.8019193857965451
+  tie_set_size: 42
+frozen:
+  date: '2026-11-29'
+  git_commit: d53540f

@@ -1,0 +1,107 @@
+# Pre-registered CNN search for S3 (decisions D30–D34), written and committed before any CNN
+# fold-run. Read by `solar-fault train-cnn` (src/solar_fault_classification/cnn/search.py).
+# Every config is scored on S1's grouped CV folds of the 521 development images (fold_r0..r4);
+# the test set is never read by this search.
+
+seed: 20261215                 # runtime.MAIN_SEED; fold seeds come from (seed, repeat, fold)
+test_train_ratio: 0.25         # validation/training size in 5-fold CV, for the corrected SE (D20)
+threads: 2                     # torch threads per process (D31): results depend on it, the
+                               # number of worker processes never does
+pretrained: true
+pre_resize: 2.0                # training images shrunk to 2 x the training size (short side)
+budget_hours: 48.0             # compute cap of the whole search (the user, 2026-11-30)
+freeze_date: "2026-12-05T23:59:00+07:00"   # hard stop for the search (Bangkok time)
+workers:                       # fold-runs at once, from the pilot (scratch/s3-pilot.json):
+  default: 3                   # ConvNeXt-T 224: 8.1 img/s, 2.4 GB per worker
+  vgg16: 2                     # 3.2 img/s at 5.6 GB per worker; 3 workers would need ~17 GB
+  large_images: 3              # img_size > 224: ConvNeXt-T 288 gives 5.1 img/s (2 workers 3.8)
+
+backbones:                     # family settings from the literature, the same in every stage
+  convnext_tiny: {drop_path: 0.1}
+  dinov3_convnext_tiny: {drop_path: 0.1}
+  resnet50: {drop_path: 0.05}
+  efficientnet_b0: {drop_path: 0.1}
+  vgg16: {drop_rate: 0.5}      # VGG's own dropout in fc6/fc7; it has no drop-path
+excluded:
+  efficientnetv2_s: >-
+    training costs 0.69 s/img at 224 px and 1.07 s/img at its native 300 px (4 threads, measured
+    2026-11-30), 2.3-3.6 times ConvNeXt-T: one 25-fold CV alone would exceed the whole budget
+
+recipe:                        # R0, the starting recipe
+  img_size: 224
+  epochs: 15
+  batch: 16
+  lr: 1.0e-4                   # peak learning rate of the backbone (AdamW)
+  head_lr_mult: 10.0           # the new classifier learns 10 x faster
+  weight_decay: 0.05           # none on norm weights and biases
+  warmup_epochs: 1             # linear warm-up, then cosine down to final_lr_frac x peak
+  final_lr_frac: 0.01
+  label_smoothing: 0.1
+  freeze: false
+  layer_decay: null
+  class_weight: null
+  aug: light
+  degrade: false
+
+augmentations:                 # training images only
+  light: {scale: [0.4, 1.0], ratio: [0.75, 1.3333333], hflip: 0.5}
+  strong: {scale: [0.25, 1.0], ratio: [0.75, 1.3333333], hflip: 0.5, rotate: 15.0,
+           jitter: [0.2, 0.2, 0.1], erase: 0.25}
+degrade_aug: {p: 0.5, short: [128, 320], quality: [40, 90]}   # follow-up of D28
+
+views:                         # every fold model scores its validation images under all of them
+  - {mode: centre}
+  - {mode: centre, flip: true}
+  - {mode: squash}
+  - {mode: squash, flip: true}
+  - {mode: centre, scale: 1.15}
+  - {mode: centre, scale: 1.15, flip: true}
+  - {mode: squash, scale: 1.15}
+  - {mode: squash, scale: 1.15, flip: true}
+  - {mode: centre, degrade: true}
+  - {mode: centre, flip: true, degrade: true}
+  - {mode: squash, degrade: true}
+  - {mode: squash, flip: true, degrade: true}
+compare_variant: [centre, centre-flip]   # V3: every training config is compared on it
+variants:                      # TTA candidates (mean of their views), chosen when freezing
+  V1: [centre]
+  V2: [squash]
+  V3: [centre, centre-flip]
+  V4: [squash, squash-flip]
+  V5: [centre, centre-flip, squash, squash-flip]
+  V6: [centre-x1.15, centre-flip-x1.15]
+  V7: [squash-x1.15, squash-flip-x1.15]
+  V8: [centre, centre-flip, squash, squash-flip, centre-x1.15, centre-flip-x1.15, squash-x1.15,
+       squash-flip-x1.15]
+degraded_variant: [centre-deg, centre-flip-deg]   # report-only robustness check (D28)
+
+stages:
+  C1:                          # every backbone on R0
+    repeats: [0]
+    backbones: [convnext_tiny, dinov3_convnext_tiny, resnet50, efficientnet_b0, vgg16]
+  C2:                          # one factor at a time from R0 on the C1 winner
+    repeats: [0]
+    factors:
+      img_size: [288]
+      freeze: [true]
+      aug: [strong]
+      degrade: [true]
+      class_weight: [balanced]
+      lr_mult: [0.3, 3.0]      # an edge winner gets one more step in the same ratio
+      epochs: [30]
+      layer_decay: [0.75]      # layer-wise LR decay: the schedule's shape across depth
+  C3:                          # finalists decided on fresh repeats only
+    finalists: 2
+    repeats: [1, 2, 3, 4]
+  seeds:                       # seed variance of the winner (report only)
+    base_seeds: [20261216, 20261217]
+    repeats: [0]
+  final:                       # fits on all 521 images: cnn, cnn-seed1, cnn-seed2
+    seeds: [20261215, 20261216, 20261217]
+
+selection: >-
+  D20 everywhere: highest mean OOF accuracy (V3); configs within one corrected SE of the best
+  (Nadeau-Bengio, on the folds compared) are tied; among tied, highest balanced accuracy; exact
+  ties by the canonical config order
+gallery: configs/models/cnn_gallery.csv
+overlay_boxes: configs/models/cnn_overlay_boxes.csv

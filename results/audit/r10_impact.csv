@@ -1,0 +1,9 @@
+model_id,accuracy_all,accuracy_without_affected,difference_points,affected_pictures,affected_correct_over_repeats
+logreg,0.892131,0.891228,0.090245,8,38/40
+svm,0.892898,0.893177,-0.027912,8,35/40
+knn,0.801919,0.803899,-0.197925,8,27/40
+dtree,0.681382,0.683431,-0.204884,8,22/40
+mlp,0.897505,0.895906,0.159837,8,40/40
+cnn,0.893282,0.893177,0.010476,8,36/40
+ens-cnn-mlp,0.917083,0.916179,0.090320,8,39/40
+ens-cnn-mlp-logreg,0.910173,0.908772,0.140081,8,40/40

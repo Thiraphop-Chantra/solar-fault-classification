@@ -1,0 +1,164 @@
+# Pinned external assets.
+# `uv run solar-fault fetch-assets` downloads each entry into the project, checks its SHA-256,
+# and skips files that are already present with the right hash. Every entry is also listed
+# in SOURCES.md. Revisions are full commit hashes, so the content cannot change under us.
+
+backbones:
+  # key: short name used in code and results; timm: the timm model name to build.
+  - key: resnet50
+    timm: resnet50.a1_in1k
+    repo: timm/resnet50.a1_in1k
+    revision: 767268603ca0cb0bfe326fa87277f19c419566ef
+    file: model.safetensors
+    sha256: 773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb
+    bytes: 102469840
+    license: Apache-2.0
+  - key: efficientnet_b0
+    timm: efficientnet_b0.ra_in1k
+    repo: timm/efficientnet_b0.ra_in1k
+    revision: 1b5383e5f79cc0f7fc067e372f8f26a5fa73f26a
+    file: model.safetensors
+    sha256: d569899762ea9b1384ee07f4af64805cf8caa1c55f9253ebb1080dc40e87a2cd
+    bytes: 21355344
+    license: Apache-2.0
+  - key: efficientnetv2_s
+    timm: tf_efficientnetv2_s.in21k_ft_in1k
+    repo: timm/tf_efficientnetv2_s.in21k_ft_in1k
+    revision: ea9abc143ea2b9d8e1ec1de277bce02149b9cf0e
+    file: model.safetensors
+    sha256: 6f1933fb6c0d760eae03863ad0110570393e16c0610f8fe94dc9f978e52ec59c
+    bytes: 86523256
+    license: Apache-2.0
+  - key: convnext_tiny
+    timm: convnext_tiny.fb_in22k_ft_in1k
+    repo: timm/convnext_tiny.fb_in22k_ft_in1k
+    revision: bc48a87f119bae1b06418f5340bfa97ef75d4609
+    file: model.safetensors
+    sha256: 77b619e187de71bce58721689da0c009e84cc20677293d7d43105307e34d868a
+    bytes: 114374272
+    license: Apache-2.0
+  - key: vgg16
+    timm: vgg16.tv_in1k
+    repo: timm/vgg16.tv_in1k
+    revision: b8d8aa2dd860af9233c8c67385a8097fd6c35d3f
+    file: model.safetensors
+    sha256: 57b026918159a6bf9faf8405c3a551903768e7138989d9c6224a14227203fad8
+    bytes: 553432986
+    license: BSD-3-Clause
+  - key: dinov2_vits14
+    timm: vit_small_patch14_dinov2.lvd142m
+    repo: timm/vit_small_patch14_dinov2.lvd142m
+    revision: 4610ca143709d58a633b6397a74412c2c3842454
+    file: model.safetensors
+    sha256: 04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081
+    bytes: 88240510
+    license: Apache-2.0
+  - key: dinov2_vits14_reg4
+    timm: vit_small_patch14_reg4_dinov2.lvd142m
+    repo: timm/vit_small_patch14_reg4_dinov2.lvd142m
+    revision: c04b5193082a8d5b0c4856c7937384a48136c5de
+    file: model.safetensors
+    sha256: dca70548ecd7b03ffba6172c4db403014511b5ee6073f9fca72ba9e6e602a25d
+    bytes: 88245200
+    license: Apache-2.0
+  - key: dinov2_vitb14
+    timm: vit_base_patch14_dinov2.lvd142m
+    repo: timm/vit_base_patch14_dinov2.lvd142m
+    revision: 4685c99dabffe5affac90bd99dbffd25801ae58d
+    file: model.safetensors
+    sha256: 55cbb5d887b336d430e649c277b85a1429e724871f9d02ac16203235886d8c7b
+    bytes: 346334872
+    license: Apache-2.0
+  - key: clip_vitb16
+    timm: vit_base_patch16_clip_224.openai
+    repo: timm/vit_base_patch16_clip_224.openai
+    revision: 977e3dd0ec55ab8da155f2fbeb6b5f54948b6e3d
+    file: open_clip_model.safetensors
+    sha256: 4b8699299b1e8997753c64b052ba32031449d5d853f55a039148560ee02b820f
+    bytes: 598516980
+    license: Apache-2.0 (timm card; OpenAI CLIP weights are MIT)
+  - key: siglip2_vitb16
+    timm: vit_base_patch16_siglip_224.v2_webli
+    repo: timm/vit_base_patch16_siglip_224.v2_webli
+    revision: 4c3661e5ac879a276ddc5ddc6d3f0ecc78fd5d82
+    file: model.safetensors
+    sha256: 9106b0d8d9d02ea90fc3571fffd1557cf444736f695ee40b1e57c856bc3d9494
+    bytes: 371551936
+    license: Apache-2.0
+  - key: dinov3_vits16
+    timm: vit_small_patch16_dinov3.lvd1689m
+    repo: timm/vit_small_patch16_dinov3.lvd1689m
+    revision: 3bf4720a82ec2066db88137180ff1f83a675cef0
+    file: model.safetensors
+    sha256: 2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040
+    bytes: 86362376
+    license: DINOv3 License (accepted 2026-11-29; text in docs/licenses/DINOv3-LICENSE.md)
+  - key: dinov3_convnext_tiny
+    timm: convnext_tiny.dinov3_lvd1689m
+    repo: timm/convnext_tiny.dinov3_lvd1689m
+    revision: 39c7bb32f83c11bbb13cb23058f8852a4dac88ed
+    file: model.safetensors
+    sha256: a7637753a2e85d709d1a5474e13382d39e7bc581a35868b477585c970f36847f
+    bytes: 111298008
+    license: DINOv3 License (accepted 2026-11-29; text in docs/licenses/DINOv3-LICENSE.md)
+  - key: dinov3_vitb16
+    timm: vit_base_patch16_dinov3.lvd1689m
+    repo: timm/vit_base_patch16_dinov3.lvd1689m
+    revision: c6a5fb7d12bbd3cf3b0079253141c3332aaed7da
+    file: model.safetensors
+    sha256: 1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332
+    bytes: 342579728
+    license: DINOv3 License (accepted 2026-11-29; text in docs/licenses/DINOv3-LICENSE.md)
+
+fonts:
+  # Files are saved under report/fonts/<key>/. `bytes` and `git_sha1` come from the source
+  # (GitHub API at the pinned commit; the server's Content-Length for f0nt.com) and are checked
+  # on every fetch; sha256 is recorded once those checks pass (`fetch-assets --record`).
+  - key: sarabun
+    license: OFL-1.1
+    files:
+      - url: https://raw.githubusercontent.com/google/fonts/e774067705989f0bcb5e32eb0e8f76c24d679f92/ofl/sarabun/Sarabun-Regular.ttf
+        name: Sarabun-Regular.ttf
+        bytes: 90220
+        git_sha1: 161c9ac9a14e26dba0b9be14496fae451e5c2e24
+        sha256: 226d4f368fbc0457990ddef2692679badfd2c1a4e89e5ac4d43c10ba7743b2f1
+      - url: https://raw.githubusercontent.com/google/fonts/e774067705989f0bcb5e32eb0e8f76c24d679f92/ofl/sarabun/Sarabun-Italic.ttf
+        name: Sarabun-Italic.ttf
+        bytes: 93248
+        git_sha1: c2147e28cd0322df7cbdf169a0442fbee422e546
+        sha256: 595a968e97a8b8179a6bde2d74d4f91b11475dcfb6cf270037d76d8ed71160ea
+      - url: https://raw.githubusercontent.com/google/fonts/e774067705989f0bcb5e32eb0e8f76c24d679f92/ofl/sarabun/Sarabun-Bold.ttf
+        name: Sarabun-Bold.ttf
+        bytes: 89804
+        git_sha1: 7e5d768073a16576b75830c3c0c0011090b50a88
+        sha256: d38308ca27d067b9a1b79006337c1f9a66c29aa016d96a9d88d3801da7fa83b9
+      - url: https://raw.githubusercontent.com/google/fonts/e774067705989f0bcb5e32eb0e8f76c24d679f92/ofl/sarabun/Sarabun-BoldItalic.ttf
+        name: Sarabun-BoldItalic.ttf
+        bytes: 92948
+        git_sha1: 8e78f9e7221a2ac19f39c278472312f9e6943154
+        sha256: 5ef1b930f9a3afed5ec83374b5617cad3a89d91a8fc5e372dc028c2aa2950f8d
+      - url: https://raw.githubusercontent.com/google/fonts/e774067705989f0bcb5e32eb0e8f76c24d679f92/ofl/sarabun/OFL.txt
+        name: OFL.txt
+        bytes: 4387
+        git_sha1: a7d3a1261866388dac5f9dc2c51982121c1e0c07
+        sha256: b26cae1321380296ba8311b632a397d5eac11b47197f9d0aa0b9310f1531ad60
+  - key: th-sarabun-new
+    license: no licence file in the archive; see the fonts' embedded name table and docs/toolbox.md
+    files:
+      # Direct file behind https://www.f0nt.com/?dl_name=sipafonts/THSarabunNew.zip (302 redirect).
+      - url: https://www.f0nt.com/wp-content/files/sipafonts/THSarabunNew.zip
+        name: THSarabunNew.zip
+        bytes: 434047
+        sha256: 7a3db732e475b0b8adb10adf4058e7d8161ecef157f56f9711c229c73bedc592
+        unzip: true
+
+extras:
+  # Weights other libraries would otherwise download on first use (often truncated through the
+  # sandbox proxy). Fetched here with resume and hash checks, into the cache the library reads.
+  - key: mobilenet_v3_small
+    used_by: imagededup CNN (torchvision IMAGENET1K_V1 weights)
+    url: https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth
+    dest: .cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+    sha256_prefix: 047dcff4
+    sha256: 047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f
+    license: BSD-3-Clause (torchvision)

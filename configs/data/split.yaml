@@ -1,0 +1,16 @@
+# Train/test split and cross-validation folds (decision D18). Read by `solar-fault prepare-data`.
+# The unit is the split group (same-scene and unsure duplicates together); stratified by the
+# final label. The test fold is chosen among `n_seeds` shuffles by a model-free rule: class
+# counts within one image of the target share, then the smallest tag-share difference plus the
+# KS distance of image sizes between test and development.
+test_fraction: 0.2
+n_seeds: 200
+base_seed: 20261215        # runtime.MAIN_SEED
+cv_folds: 5
+cv_repeats: 5
+cv_base_seed: 20261216     # MAIN_SEED + 1; repeat r uses cv_base_seed + r
+balance_tags: [framing, view, flag_watermark, flag_text, flag_annotation, flag_composite,
+               flag_studio, flag_snow_in_scene, flag_people_tools, flag_screenshot]
+balance_size: short_side
+# Set after the first build; a build whose split differs fails unless run with --refreeze.
+frozen_fingerprint: "78ef0e26dfb7cb09"   # frozen 2026-11-29 after the S1 review

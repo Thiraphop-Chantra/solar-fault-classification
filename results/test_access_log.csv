@@ -1,0 +1,3 @@
+utc,git_head,purpose,caller
+2026-12-02T05:45:55+00:00,008ca5e,"S3 one-time evaluation of all frozen models (D33): test images, their test-side copies and the files S1 excluded",holdout.py:180
+2026-12-02T10:26:19+00:00,39c1065,S3 one-command pipeline check (D33): the frozen configs retrained from data/raw reproduce the official test numbers; no decision uses this read,holdout.py:180

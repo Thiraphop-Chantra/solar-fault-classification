@@ -1,0 +1,27 @@
+{
+ "freeze_manifest_verify": {
+  "before_src_fixes": {
+   "log": "scratch/s4/freeze-manifest-verify.log",
+   "start": "start 01:38:10 head 4a1fc84 srcdiff ''",
+   "result": "manifest verified: 0 mismatches",
+   "end": "exit 0 end 02:41:21"
+  },
+  "after_src_fixes": {
+   "log": "scratch/s4/freeze-manifest-verify-after.log",
+   "start": "start 22:50:02 head 7fc8c06 srcdiff ' 8 files changed, 234 insertions(+), 64 deletions(-)'",
+   "result": "manifest verified: 0 mismatches",
+   "end": "exit 0 end 23:38:03"
+  }
+ },
+ "protected_files": {
+  "files_before": 1438,
+  "files_after": 1438,
+  "removed": [],
+  "added": [],
+  "changed": [
+   "configs/models/test_error_review.csv"
+  ],
+  "note": "configs/models/test_error_review.csv: two notes corrected on purpose (D42)"
+ },
+ "test_access_log_rows": 2
+}

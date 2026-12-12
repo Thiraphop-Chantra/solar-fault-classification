@@ -1,0 +1,34 @@
+# Near-duplicate candidates and how they were reviewed (decision D14).
+# Read by the review workflow and by tests/test_dataset_integrity.py. The audit command
+# (`solar-fault audit-data`) computes the signals; people give the verdicts in pair_review.csv.
+
+embedding:
+  backbone: dinov2_vits14  # DINOv2 ViT-S/14 at 224 px, whole-image ("squash") and centre views,
+  img_size: 224            # each also mirrored, plus five 60 % crops (four corners and centre)
+  crop_fraction: 0.6
+
+candidate_rules:  # which pairs get a SIFT check and a row in near_duplicate_candidates.csv
+  k_global: 10        # each image's 10 nearest neighbours by global cosine
+  k_crop: 5           # ... and 5 nearest by crop score
+  phash_max: 12       # every pair whose pHash (mirror-aware) differs by at most 12 bits
+  global_min: 0.90    # every pair with cosine >= 0.90 (at most 30 per image)
+  cap_per_image: 30
+  exif_window_s: 1800 # same EXIF camera and capture time within 30 minutes
+
+# Tier A: every candidate pair matching any rule below was looked at.
+review_all: "phash_d <= 12 or cos_global >= 0.95 or crop_score >= 0.97 or (sift_inliers >= 100 and sift_coverage >= 0.3) or (rank_ab == 1 and rank_ba == 1)"
+
+# Tier B: the remaining candidates, in these orders, until `stop_after` pairs in a row were all
+# 'different' (each list counts its own run).
+ordered_lists:
+  - {name: B1_cos, sort: cos_global, ascending: false}
+  - {name: B2_crop, sort: crop_score, ascending: false}
+  - {name: B3_sift, sort: sift_inliers, ascending: false}
+  - {name: B4_nn, sort: cos_global, ascending: false, where: "rank_ab == 1 or rank_ba == 1"}
+stop_after: 48
+
+# Independent re-check in the tests: a pair this close that ends up across train/test or across
+# CV folds must carry a human verdict 'different'.
+recheck:
+  phash_max: 6
+  cos_min: 0.97

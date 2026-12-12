@@ -1,0 +1,9 @@
+variant,views,accuracy,balanced_accuracy,chosen
+V1,centre,0.890978886756238,0.8808191248453914,False
+V2,squash,0.8879078694817659,0.8781403436096454,False
+V3,centre + centre-flip,0.8932821497120921,0.885034219333891,False
+V4,squash + squash-flip,0.8871401151631477,0.8794183548141273,False
+V5,centre + centre-flip + squash + squash-flip,0.8925143953934741,0.8818531099739129,False
+V6,centre-x1.15 + centre-flip-x1.15,0.8932821497120921,0.8874283757238995,True
+V7,squash-x1.15 + squash-flip-x1.15,0.8882917466410749,0.8772373283387978,False
+V8,centre + centre-flip + squash + squash-flip + centre-x1.15 + centre-flip-x1.15 + squash-x1.15 + squash-flip-x1.15,0.8944337811900193,0.8847481396808785,False

@@ -1,0 +1,12 @@
+edit,n,review_recall
+resize50,60,1.0
+jpeg_q40,60,1.0
+crop85_offcentre,60,0.9833
+crop70_offcentre,60,0.9667
+crop60_centre,60,1.0
+hflip,60,1.0
+rot5,60,0.9833
+bright130,60,1.0
+text_overlay,60,1.0
+letterbox,60,1.0
+all,600,0.9933

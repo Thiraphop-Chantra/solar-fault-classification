@@ -1,0 +1,23 @@
+{
+  "leakage_features": [
+    "dinov3_vitb16@512/centre/cls+mean/flip",
+    "siglip2_vitb16@224/centre/map"
+  ],
+  "n_pairs_listed": 48,
+  "n_confident_errors": 7,
+  "logreg_config": {
+    "C": 1.0,
+    "algorithm": "logreg",
+    "class_weight": "balanced",
+    "feature": "dinov3_vitb16@512/centre/cls+mean/flip",
+    "prep": "std"
+  },
+  "knn_config": {
+    "algorithm": "knn",
+    "feature": "dinov3_vitb16@512/centre/cls+mean/flip",
+    "k": 5,
+    "metric": "euclidean",
+    "prep": "std",
+    "weights": "distance"
+  }
+}

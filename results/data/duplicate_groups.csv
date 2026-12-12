@@ -1,0 +1,217 @@
+type,group,size,members,original_labels,cross_class,outcome
+exact,Bird-drop/Bird (10).jpg,4,Bird-drop/Bird (10).jpg;Bird-drop/Bird (4).jpg;Bird-drop/Bird (40).jpg;Bird-drop/Bird (8).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (103).jpg,3,Bird-drop/Bird (103).jpg;Bird-drop/Bird (80).jpg;Bird-drop/Bird (99).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (107).jpg,2,Bird-drop/Bird (107).jpg;Bird-drop/Bird (118).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (108).jpg,2,Bird-drop/Bird (108).jpg;Bird-drop/Bird (13).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (109).jpg,2,Bird-drop/Bird (109).jpg;Bird-drop/Bird (121).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (11).jpg,3,Bird-drop/Bird (11).jpg;Bird-drop/Bird (133).jpg;Bird-drop/Bird (168).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (110).jpg,3,Bird-drop/Bird (110).jpg;Bird-drop/Bird (116).jpg;Bird-drop/Bird (76).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (112).jpg,2,Bird-drop/Bird (112).jpg;Bird-drop/Bird (30).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (117).jpg,2,Bird-drop/Bird (117).jpg;Bird-drop/Bird (77).jpg,Bird-drop,False,excluded
+exact,Bird-drop/Bird (119).jpg,3,Bird-drop/Bird (119).jpg;Bird-drop/Bird (79).jpg;Bird-drop/Bird (86).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (124).jpg,2,Bird-drop/Bird (124).jpg;Bird-drop/Bird (163).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (125).jpg,2,Bird-drop/Bird (125).jpg;Bird-drop/Bird (130).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (132).jpg,2,Bird-drop/Bird (132).jpg;Bird-drop/Bird (195).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (135).jpg,2,Bird-drop/Bird (135).jpg;Bird-drop/Bird (139).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (141).jpg,2,Bird-drop/Bird (141).jpg;Bird-drop/Bird (142).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (143).jpg,2,Bird-drop/Bird (143).jpg;Bird-drop/Bird (39).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (144).jpg,4,Bird-drop/Bird (144).jpg;Bird-drop/Bird (147).jpg;Bird-drop/Bird (182).jpg;Bird-drop/Bird (6).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (145).jpg,2,Bird-drop/Bird (145).jpg;Bird-drop/Bird (44).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (150).jpg,2,Bird-drop/Bird (150).jpg;Bird-drop/Bird (19).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (162).jpg,2,Bird-drop/Bird (162).jpg;Bird-drop/Bird (51).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (164).jpg,3,Bird-drop/Bird (164).jpg;Bird-drop/Bird (52).jpg;Bird-drop/Bird (58).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (165).jpg,2,Bird-drop/Bird (165).jpg;Bird-drop/Bird (55).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (166).jpg,2,Bird-drop/Bird (166).jpg;Bird-drop/Bird (60).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (17).jpg,2,Bird-drop/Bird (17).jpg;Bird-drop/Bird (172).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (174).jpg,2,Bird-drop/Bird (174).jpg;Bird-drop/Bird (38).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (175).jpg,2,Bird-drop/Bird (175).jpg;Bird-drop/Bird (183).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (176).jpg,6,Bird-drop/Bird (176).jpg;Bird-drop/Bird (184).jpg;Bird-drop/Bird (22).jpg;Bird-drop/Bird (46).jpg;Bird-drop/Bird (57).jpg;Physical-Damage/Physical (51).jpg,Bird-drop;Physical-Damage,True,copy;kept
+exact,Bird-drop/Bird (178).jpg,2,Bird-drop/Bird (178).jpg;Bird-drop/Bird (64).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (190).jpg,2,Bird-drop/Bird (190).jpg;Bird-drop/Bird (194).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (191).jpg,2,Bird-drop/Bird (191).jpg;Bird-drop/Bird (197).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (192).jpg,2,Bird-drop/Bird (192).jpg;Bird-drop/Bird (196).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (193).jpg,2,Bird-drop/Bird (193).jpg;Dusty/Dust (187).jpg,Bird-drop;Dusty,True,copy
+exact,Bird-drop/Bird (25).jpg,2,Bird-drop/Bird (25).jpg;Bird-drop/Bird (74).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (37).jpg,2,Bird-drop/Bird (37).jpg;Bird-drop/Bird (41).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (49).jpg,2,Bird-drop/Bird (49).jpg;Bird-drop/Bird (53).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (5).jpg,2,Bird-drop/Bird (5).jpg;Bird-drop/Bird (70).jpg,Bird-drop,False,copy;kept
+exact,Bird-drop/Bird (61).jpg,2,Bird-drop/Bird (61).jpg;Bird-drop/Bird (62).jpg,Bird-drop,False,copy
+exact,Bird-drop/Bird (81).jpg,2,Bird-drop/Bird (81).jpg;Bird-drop/Bird (87).jpg,Bird-drop,False,copy;kept
+exact,Clean/Clean (10).JPG,2,Clean/Clean (10).JPG;Clean/Clean (141).JPG,Clean,False,copy
+exact,Clean/Clean (132).jpg,2,Clean/Clean (132).jpg;Clean/Clean (188).jpg,Clean,False,copy;kept
+exact,Clean/Clean (150).jpg,2,Clean/Clean (150).jpg;Clean/Clean (161).jpg,Clean,False,copy;kept
+exact,Clean/Clean (153).jpg,2,Clean/Clean (153).jpg;Clean/Clean (157).jpg,Clean,False,copy;kept
+exact,Clean/Clean (173).jpg,2,Clean/Clean (173).jpg;Clean/Clean (178).jpg,Clean,False,copy;kept
+exact,Clean/Clean (183).jpg,2,Clean/Clean (183).jpg;Clean/Clean (30).jpg,Clean,False,copy;kept
+exact,Clean/Clean (19).jpg,3,Clean/Clean (19).jpg;Clean/Clean (87).jpg;Clean/Clean (90).jpg,Clean,False,copy;kept
+exact,Dusty/Dust (105).jpg,2,Dusty/Dust (105).jpg;Dusty/Dust (26).jpg,Dusty,False,copy;kept
+exact,Dusty/Dust (11).jpg,2,Dusty/Dust (11).jpg;Dusty/Dust (23).jpg,Dusty,False,copy;kept
+exact,Dusty/Dust (16).jpg,3,Dusty/Dust (16).jpg;Dusty/Dust (166).jpg;Dusty/Dust (172).jpg,Dusty,False,copy;kept
+exact,Dusty/Dust (183).jpg,2,Dusty/Dust (183).jpg;Dusty/Dust (184).jpg,Dusty,False,copy;kept
+exact,Dusty/Dust (2).jpg,2,Dusty/Dust (2).jpg;Dusty/Dust (35).jpg,Dusty,False,copy;kept
+exact,Dusty/Dust (25).jpg,2,Dusty/Dust (25).jpg;Dusty/Dust (83).jpg,Dusty,False,copy;kept
+exact,Electrical-damage/Electrical (1).jpg,2,Electrical-damage/Electrical (1).jpg;Electrical-damage/Electrical (63).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (1).png,2,Electrical-damage/Electrical (1).png;Electrical-damage/Electrical (3).png,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (18).jpg,2,Electrical-damage/Electrical (18).jpg;Electrical-damage/Electrical (29).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (20).jpg,2,Electrical-damage/Electrical (20).jpg;Electrical-damage/Electrical (98).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (32).jpg,2,Electrical-damage/Electrical (32).jpg;Electrical-damage/Electrical (88).jpg,Electrical-damage,False,copy
+exact,Electrical-damage/Electrical (34).jpg,2,Electrical-damage/Electrical (34).jpg;Electrical-damage/Electrical (90).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (35).jpg,2,Electrical-damage/Electrical (35).jpg;Electrical-damage/Electrical (45).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (37).jpg,2,Electrical-damage/Electrical (37).jpg;Electrical-damage/Electrical (44).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (47).jpg,2,Electrical-damage/Electrical (47).jpg;Electrical-damage/Electrical (91).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (74).jpg,2,Electrical-damage/Electrical (74).jpg;Electrical-damage/Electrical (82).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (75).jpg,2,Electrical-damage/Electrical (75).jpg;Electrical-damage/Electrical (83).jpg,Electrical-damage,False,copy;kept
+exact,Electrical-damage/Electrical (76).jpg,2,Electrical-damage/Electrical (76).jpg;Electrical-damage/Electrical (84).jpg,Electrical-damage,False,copy;kept
+exact,Physical-Damage/Physical (15).jpg,2,Physical-Damage/Physical (15).jpg;Physical-Damage/Physical (69).jpg,Physical-Damage,False,copy
+exact,Physical-Damage/Physical (29).jpg,2,Physical-Damage/Physical (29).jpg;Physical-Damage/Physical (7).jpg,Physical-Damage,False,copy;kept
+exact,Physical-Damage/Physical (43).jpg,2,Physical-Damage/Physical (43).jpg;Physical-Damage/Physical (50).jpg,Physical-Damage,False,copy;kept
+exact,Physical-Damage/Physical (55).jpg,2,Physical-Damage/Physical (55).jpg;Physical-Damage/Physical (65).jpg,Physical-Damage,False,copy;kept
+exact,Physical-Damage/Physical (60).jpg,2,Physical-Damage/Physical (60).jpg;Physical-Damage/Physical (67).jpg,Physical-Damage,False,copy
+exact,Snow-Covered/Snow (101).jpg,2,Snow-Covered/Snow (101).jpg;Snow-Covered/Snow (57).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (102).jpg,2,Snow-Covered/Snow (102).jpg;Snow-Covered/Snow (105).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (112).jpg,2,Snow-Covered/Snow (112).jpg;Snow-Covered/Snow (61).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (37).jpg,2,Snow-Covered/Snow (37).jpg;Snow-Covered/Snow (85).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (45).jpg,2,Snow-Covered/Snow (45).jpg;Snow-Covered/Snow (58).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (50).jpg,2,Snow-Covered/Snow (50).jpg;Snow-Covered/Snow (55).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (64).jpg,4,Snow-Covered/Snow (64).jpg;Snow-Covered/Snow (66).jpg;Snow-Covered/Snow (67).jpg;Snow-Covered/Snow (90).jpg,Snow-Covered,False,copy;kept
+exact,Snow-Covered/Snow (68).jpg,2,Snow-Covered/Snow (68).jpg;Snow-Covered/Snow (69).jpg,Snow-Covered,False,copy;kept
+same_photo,Bird-drop/Bird (1).jpeg,4,Bird-drop/Bird (1).jpeg;Bird-drop/Bird (134).JPG;Bird-drop/Bird (174).jpg;Bird-drop/Bird (38).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (10).jpg,5,Bird-drop/Bird (10).jpg;Bird-drop/Bird (4).jpg;Bird-drop/Bird (40).jpg;Bird-drop/Bird (8).jpg;Bird-drop/New/7.JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (104).jpg,2,Bird-drop/Bird (104).jpg;Bird-drop/Bird (82).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (107).jpg,5,Bird-drop/Bird (107).jpg;Bird-drop/Bird (118).jpg;Bird-drop/Bird (165).jpg;Bird-drop/Bird (48).jpg;Bird-drop/Bird (55).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (110).jpg,12,Bird-drop/Bird (110).jpg;Bird-drop/Bird (116).jpg;Bird-drop/Bird (141).jpg;Bird-drop/Bird (142).jpg;Bird-drop/Bird (190).jpg;Bird-drop/Bird (194).jpg;Bird-drop/Bird (20).jpg;Bird-drop/Bird (21).jpg;Bird-drop/Bird (43).jpg;Bird-drop/Bird (61).jpg;Bird-drop/Bird (62).jpg;Bird-drop/Bird (76).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (112).jpg,4,Bird-drop/Bird (112).jpg;Bird-drop/Bird (145).jpg;Bird-drop/Bird (30).jpg;Bird-drop/Bird (44).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (114).jpg,3,Bird-drop/Bird (111).jpg;Bird-drop/Bird (114).jpg;Bird-drop/New/12.JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (115).jpg,2,Bird-drop/Bird (115).jpg;Bird-drop/Bird (18).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (122).jpg,2,Bird-drop/Bird (122).jpg;Bird-drop/Bird (2).JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (125).jpg,3,Bird-drop/Bird (12).jpg;Bird-drop/Bird (125).jpg;Bird-drop/Bird (130).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (126).jpg,2,Bird-drop/Bird (126).jpg;Bird-drop/Bird (129).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (127).jpg,3,Bird-drop/Bird (127).jpg;Bird-drop/Bird (191).jpg;Bird-drop/Bird (197).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (128).jpg,2,Bird-drop/Bird (128).jpg;Bird-drop/Bird (27).JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (131).jpg,3,Bird-drop/Bird (131).jpg;Bird-drop/Bird (193).jpg;Dusty/Dust (187).jpg,Bird-drop;Dusty,True,copy;kept
+same_photo,Bird-drop/Bird (16).JPG,2,Bird-drop/Bird (16).JPG;Bird-drop/Bird (170).JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (176).jpg,7,Bird-drop/Bird (140).jpg;Bird-drop/Bird (176).jpg;Bird-drop/Bird (184).jpg;Bird-drop/Bird (22).jpg;Bird-drop/Bird (46).jpg;Bird-drop/Bird (57).jpg;Physical-Damage/Physical (51).jpg,Bird-drop;Physical-Damage,True,copy;kept
+same_photo,Bird-drop/Bird (178).jpg,5,Bird-drop/Bird (143).jpg;Bird-drop/Bird (160).jpg;Bird-drop/Bird (178).jpg;Bird-drop/Bird (39).jpg;Bird-drop/Bird (64).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (189).jpg,2,Bird-drop/Bird (189).jpg;Bird-drop/Bird (71).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (26).JPG,2,Bird-drop/Bird (26).JPG;Bird-drop/Bird (28).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (29).jpg,3,Bird-drop/Bird (29).jpg;Bird-drop/Bird (73).jpg;Bird-drop/New/11.JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (3).jpeg,2,Bird-drop/Bird (3).jpeg;Physical-Damage/Physical (44).jpg,Bird-drop;Physical-Damage,True,copy;kept
+same_photo,Bird-drop/Bird (32).JPG,5,Bird-drop/Bird (132).jpg;Bird-drop/Bird (137).JPG;Bird-drop/Bird (167).JPG;Bird-drop/Bird (195).jpg;Bird-drop/Bird (32).JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (36).jpg,2,Bird-drop/Bird (146).jpg;Bird-drop/Bird (36).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (47).jpg,2,Bird-drop/Bird (47).jpg;Bird-drop/New/15.JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (49).jpg,4,Bird-drop/Bird (120).jpg;Bird-drop/Bird (169).jpg;Bird-drop/Bird (49).jpg;Bird-drop/Bird (53).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (50).jpg,2,Bird-drop/Bird (159).jpg;Bird-drop/Bird (50).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (63).jpg,2,Bird-drop/Bird (136).JPG;Bird-drop/Bird (63).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (65).jpg,3,Bird-drop/Bird (181).jpg;Bird-drop/Bird (45).jpg;Bird-drop/Bird (65).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (67).jpg,2,Bird-drop/Bird (161).jpg;Bird-drop/Bird (67).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (69).JPG,2,Bird-drop/Bird (23).JPG;Bird-drop/Bird (69).JPG,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (7).jpg,5,Bird-drop/Bird (164).jpg;Bird-drop/Bird (52).jpg;Bird-drop/Bird (58).jpg;Bird-drop/Bird (7).jpg;Bird-drop/Bird (9).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (81).jpg,4,Bird-drop/Bird (192).jpg;Bird-drop/Bird (196).jpg;Bird-drop/Bird (81).jpg;Bird-drop/Bird (87).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/Bird (83).jpg,2,Bird-drop/Bird (78).jpg;Bird-drop/Bird (83).jpg,Bird-drop,False,copy;kept
+same_photo,Bird-drop/New/13.JPG,3,Bird-drop/Bird (117).jpg;Bird-drop/Bird (77).jpg;Bird-drop/New/13.JPG,Bird-drop,False,excluded
+same_photo,Bird-drop/New/9.JPG,2,Bird-drop/Bird (198).JPG;Bird-drop/New/9.JPG,Bird-drop,False,copy;kept
+same_photo,Clean/Clean (135).JPG,3,Clean/Clean (10).JPG;Clean/Clean (135).JPG;Clean/Clean (141).JPG,Clean,False,copy;kept
+same_photo,Clean/Clean (142).jpg,3,Clean/Clean (142).jpg;Clean/Clean (147).jpg;Clean/Clean (67).jpg,Clean,False,copy;kept
+same_photo,Clean/Clean (172).jpg,2,Clean/Clean (140).JPG;Clean/Clean (172).jpg,Clean,False,copy;kept
+same_photo,Clean/Clean (190).jpg,3,Clean/Clean (125).jpg;Clean/Clean (128).jpg;Clean/Clean (190).jpg,Clean,False,copy;kept
+same_photo,Clean/Clean (31).jpg,2,Clean/Clean (171).jpg;Clean/Clean (31).jpg,Clean,False,copy;kept
+same_photo,Clean/Clean (74).jpg,2,Clean/Clean (39).jpg;Clean/Clean (74).jpg,Clean,False,copy;kept
+same_photo,Dusty/Dust (105).jpg,4,Dusty/Dust (105).jpg;Dusty/Dust (170).jpg;Dusty/Dust (26).jpg;Dusty/Dust (27).jpg,Dusty,False,copy;kept
+same_photo,Dusty/Dust (167).jpg,2,Dusty/Dust (167).jpg;Dusty/Dust (188).jpg,Dusty,False,copy;kept
+same_photo,Dusty/Dust (180).jpg,2,Dusty/Dust (180).jpg;Dusty/Dust (3).jpg,Dusty,False,copy;kept
+same_photo,Dusty/Dust (2).jpg,3,Dusty/Dust (2).jpg;Dusty/Dust (21).jpg;Dusty/Dust (35).jpg,Dusty,False,copy;kept
+same_photo,Dusty/Dust (36).jpg,2,Dusty/Dust (181).jpg;Dusty/Dust (36).jpg,Dusty,False,copy;kept
+same_photo,Electrical-damage/Electrical (1).png,3,Electrical-damage/Electrical (1).png;Electrical-damage/Electrical (3).png;Electrical-damage/Electrical (64).JPG,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (13).jpg,2,Electrical-damage/Electrical (13).jpg;Electrical-damage/Electrical (22).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (18).jpg,3,Electrical-damage/Electrical (18).jpg;Electrical-damage/Electrical (29).jpg;Electrical-damage/Electrical (57).JPG,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (34).jpg,3,Electrical-damage/Electrical (25).jpg;Electrical-damage/Electrical (34).jpg;Electrical-damage/Electrical (90).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (4).png,2,Electrical-damage/Electrical (4).png;Electrical-damage/Electrical (86).JPG,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (42).jpg,2,Electrical-damage/Electrical (42).jpg;Electrical-damage/Electrical (9).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (47).jpg,4,Electrical-damage/Electrical (39).jpg;Electrical-damage/Electrical (47).jpg;Electrical-damage/Electrical (87).jpg;Electrical-damage/Electrical (91).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (52).jpg,2,Electrical-damage/Electrical (17).jpg;Electrical-damage/Electrical (52).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (58).jpg,4,Electrical-damage/Electrical (32).jpg;Electrical-damage/Electrical (58).jpg;Electrical-damage/Electrical (62).jpg;Electrical-damage/Electrical (88).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (66).JPG,2,Electrical-damage/Electrical (11).jpg;Electrical-damage/Electrical (66).JPG,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (70).jpg,3,Electrical-damage/Electrical (16).jpg;Electrical-damage/Electrical (19).jpg;Electrical-damage/Electrical (70).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (74).jpg,3,Electrical-damage/Electrical (23).jpg;Electrical-damage/Electrical (74).jpg;Electrical-damage/Electrical (82).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (8).jpg,3,Electrical-damage/Electrical (26).jpg;Electrical-damage/Electrical (8).jpg;Electrical-damage/Electrical (96).jpg,Electrical-damage,False,copy;kept
+same_photo,Electrical-damage/Electrical (94).jpg,3,Electrical-damage/Electrical (21).jpg;Electrical-damage/Electrical (49).jpg;Electrical-damage/Electrical (94).jpg,Electrical-damage,False,copy;kept
+same_photo,Physical-Damage/Physical (12).jpg,2,Physical-Damage/Physical (12).jpg;Physical-Damage/Physical (38).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (17).jpg,3,Physical-Damage/Physical (17).jpg;Physical-Damage/Physical (31).jpg;Physical-Damage/Physical (42).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (18).jpg,2,Physical-Damage/Physical (18).jpg;Physical-Damage/Physical (24).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (22).jpg,4,Physical-Damage/Physical (15).jpg;Physical-Damage/Physical (22).jpg;Physical-Damage/Physical (61).jpg;Physical-Damage/Physical (69).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (23).jpg,11,Physical-Damage/Physical (11).jpg;Physical-Damage/Physical (23).jpg;Physical-Damage/Physical (25).jpg;Physical-Damage/Physical (3).jpg;Physical-Damage/Physical (36).jpg;Physical-Damage/Physical (47).jpg;Physical-Damage/Physical (48).jpg;Physical-Damage/Physical (49).jpg;Physical-Damage/Physical (60).jpg;Physical-Damage/Physical (67).jpg;Physical-Damage/Physical (8).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (34).jpg,3,Physical-Damage/Physical (10).jpg;Physical-Damage/Physical (14).jpg;Physical-Damage/Physical (34).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (43).jpg,3,Physical-Damage/Physical (19).jpg;Physical-Damage/Physical (43).jpg;Physical-Damage/Physical (50).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (45).jpg,2,Physical-Damage/Physical (4).jpg;Physical-Damage/Physical (45).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (59).jpg,2,Physical-Damage/Physical (40).jpg;Physical-Damage/Physical (59).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (62).jpg,2,Physical-Damage/Physical (62).jpg;Physical-Damage/Physical (68).jpg,Physical-Damage,False,copy;kept
+same_photo,Physical-Damage/Physical (63).jpg,2,Physical-Damage/Physical (39).jpg;Physical-Damage/Physical (63).jpg,Physical-Damage,False,copy;kept
+same_photo,Snow-Covered/Snow (101).jpg,3,Snow-Covered/Snow (101).jpg;Snow-Covered/Snow (30).JPG;Snow-Covered/Snow (57).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (11).jpg,2,Snow-Covered/Snow (11).jpg;Snow-Covered/Snow (99).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (12).jpg,2,Snow-Covered/Snow (103).jpg;Snow-Covered/Snow (12).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (120).jpg,2,Snow-Covered/Snow (116).jpg;Snow-Covered/Snow (120).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (122).jpg,3,Snow-Covered/Snow (122).jpg;Snow-Covered/Snow (123).jpg;Snow-Covered/Snow (86).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (17).jpg,2,Snow-Covered/Snow (111).jpg;Snow-Covered/Snow (17).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (26).jpg,3,Snow-Covered/Snow (15).jpg;Snow-Covered/Snow (26).jpg;Snow-Covered/Snow (60).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (35).JPG,2,Snow-Covered/Snow (31).JPG;Snow-Covered/Snow (35).JPG,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (53).jpg,2,Snow-Covered/Snow (53).jpg;Snow-Covered/Snow (59).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (77).JPG,4,Snow-Covered/Snow (100).jpg;Snow-Covered/Snow (5).jpg;Snow-Covered/Snow (52).jpg;Snow-Covered/Snow (77).JPG,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (8).jpg,3,Snow-Covered/Snow (114).jpg;Snow-Covered/Snow (74).jpg;Snow-Covered/Snow (8).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (83).jpg,2,Snow-Covered/Snow (83).jpg;Snow-Covered/Snow (98).jpg,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (87).JPG,3,Snow-Covered/Snow (28).JPG;Snow-Covered/Snow (81).JPG;Snow-Covered/Snow (87).JPG,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (88).JPG,2,Snow-Covered/Snow (39).JPG;Snow-Covered/Snow (88).JPG,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (92).JPG,2,Snow-Covered/Snow (76).jpg;Snow-Covered/Snow (92).JPG,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (93).JPG,2,Snow-Covered/Snow (84).jpg;Snow-Covered/Snow (93).JPG,Snow-Covered,False,copy;kept
+same_photo,Snow-Covered/Snow (97).jpg,2,Snow-Covered/Snow (48).jpg;Snow-Covered/Snow (97).jpg,Snow-Covered,False,copy;kept
+split_group,Bird-drop/Bird (102).jpg,7,Bird-drop/Bird (102).jpg;Bird-drop/Bird (104).jpg;Bird-drop/Bird (110).jpg;Bird-drop/Bird (3).jpg;Bird-drop/Bird (32).JPG;Bird-drop/Bird (50).jpg;Bird-drop/Bird (7).jpg,Bird-drop,False,kept
+split_group,Bird-drop/Bird (108).jpg,2,Bird-drop/Bird (108).jpg;Bird-drop/Bird (49).jpg,Bird-drop,False,kept
+split_group,Bird-drop/Bird (115).jpg,3,Bird-drop/Bird (115).jpg;Dusty/Dust (142).jpg;Dusty/Dust (173).jpg,Bird-drop;Dusty,True,kept
+split_group,Bird-drop/Bird (125).jpg,2,Bird-drop/Bird (125).jpg;Bird-drop/Bird (54).jpg,Bird-drop,False,kept
+split_group,Bird-drop/Bird (135).jpg,3,Bird-drop/Bird (135).jpg;Bird-drop/Bird (96).jpg;Bird-drop/Bird (97).jpg,Bird-drop,False,kept
+split_group,Bird-drop/Bird (24).JPG,2,Bird-drop/Bird (24).JPG;Bird-drop/Bird (26).JPG,Bird-drop,False,kept
+split_group,Bird-drop/New/1.JPG,3,Bird-drop/New/1.JPG;Bird-drop/New/2.JPG;Bird-drop/New/3.JPG,Bird-drop,False,kept
+split_group,Clean/Clean (100).jpg,2,Clean/Clean (100).jpg;Dusty/Dust (141).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (101).jpg,2,Clean/Clean (101).jpg;Dusty/Dust (130).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (102).jpg,2,Clean/Clean (102).jpg;Clean/Clean (109).jpg,Clean,False,kept
+split_group,Clean/Clean (110).jpg,2,Clean/Clean (110).jpg;Clean/Clean (63).jpg,Clean,False,kept
+split_group,Clean/Clean (112).jpg,2,Clean/Clean (112).jpg;Clean/Clean (61).jpg,Clean,False,kept
+split_group,Clean/Clean (115).jpg,2,Clean/Clean (115).jpg;Clean/Clean (124).jpg,Clean,False,kept
+split_group,Clean/Clean (116).jpg,2,Clean/Clean (116).jpg;Clean/Clean (120).jpg,Clean,False,kept
+split_group,Clean/Clean (123).jpg,2,Clean/Clean (123).jpg;Clean/Clean (37).jpg,Clean,False,kept
+split_group,Clean/Clean (13).jpg,2,Clean/Clean (13).jpg;Dusty/Dust (171).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (132).jpg,2,Clean/Clean (132).jpg;Dusty/Dust (108).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (133).jpg,2,Clean/Clean (133).jpg;Clean/Clean (142).jpg,Clean,False,kept
+split_group,Clean/Clean (143).jpg,2,Clean/Clean (143).jpg;Clean/Clean (70).jpg,Clean,False,kept
+split_group,Clean/Clean (155).jpg,3,Clean/Clean (155).jpg;Clean/Clean (156).jpg;Clean/Clean (158).jpg,Clean,False,kept
+split_group,Clean/Clean (190).jpg,2,Clean/Clean (190).jpg;Clean/Clean (31).jpg,Clean,False,kept
+split_group,Clean/Clean (26).jpg,3,Clean/Clean (26).jpg;Clean/Clean (42).jpg;Clean/Clean (49).jpg,Clean,False,kept
+split_group,Clean/Clean (60).jpg,2,Clean/Clean (60).jpg;Dusty/Dust (32).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (64).jpg,2,Clean/Clean (64).jpg;Dusty/Dust (31).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (65).jpg,4,Clean/Clean (65).jpg;Clean/Clean (75).jpg;Dusty/Dust (153).jpg;Dusty/Dust (60).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (82).jpg,2,Clean/Clean (82).jpg;Dusty/Dust (64).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (84).jpg,3,Clean/Clean (84).jpg;Dusty/Dust (154).jpg;Dusty/Dust (61).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (88).jpg,4,Clean/Clean (88).jpg;Clean/Clean (89).jpg;Dusty/Dust (102).jpg;Dusty/Dust (103).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (91).jpg,4,Clean/Clean (91).jpg;Dusty/Dust (104).jpg;Dusty/Dust (44).jpg;Dusty/Dust (45).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (92).jpg,2,Clean/Clean (92).jpg;Dusty/Dust (106).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (96).jpg,3,Clean/Clean (96).jpg;Dusty/Dust (111).jpg;Dusty/Dust (112).jpg,Clean;Dusty,True,kept
+split_group,Clean/Clean (97).jpg,3,Clean/Clean (97).jpg;Clean/Clean (98).jpg;Clean/Clean (99).jpg,Clean,False,kept
+split_group,Dusty/Dust (114).jpg,2,Dusty/Dust (114).jpg;Dusty/Dust (115).jpg,Dusty,False,kept
+split_group,Dusty/Dust (119).jpg,2,Dusty/Dust (119).jpg;Dusty/Dust (123).jpg,Dusty,False,kept
+split_group,Dusty/Dust (133).jpg,2,Dusty/Dust (133).jpg;Dusty/Dust (134).jpg,Dusty,False,kept
+split_group,Dusty/Dust (136).jpg,2,Dusty/Dust (136).jpg;Dusty/Dust (137).jpg,Dusty,False,kept
+split_group,Dusty/Dust (147).jpg,2,Dusty/Dust (147).jpg;Dusty/Dust (148).jpg,Dusty,False,kept
+split_group,Dusty/Dust (159).jpg,2,Dusty/Dust (159).jpg;Dusty/Dust (160).jpg,Dusty,False,kept
+split_group,Dusty/Dust (167).jpg,2,Dusty/Dust (167).jpg;Dusty/Dust (2).jpg,Dusty,False,kept
+split_group,Dusty/Dust (46).jpg,3,Dusty/Dust (46).jpg;Dusty/Dust (59).jpg;Dusty/Dust (62).jpg,Dusty,False,kept
+split_group,Dusty/Dust (65).jpg,2,Dusty/Dust (65).jpg;Dusty/Dust (68).jpg,Dusty,False,kept
+split_group,Dusty/Dust (80).jpg,4,Dusty/Dust (80).jpg;Dusty/Dust (81).jpg;Dusty/Dust (82).jpg;Dusty/Dust (89).jpg,Dusty,False,kept
+split_group,Dusty/Dust (84).jpg,6,Dusty/Dust (84).jpg;Dusty/Dust (85).jpg;Dusty/Dust (86).jpg;Dusty/Dust (87).jpg;Dusty/Dust (88).jpg;Dusty/Dust (90).jpg,Dusty,False,kept
+split_group,Dusty/Dust (94).jpg,2,Dusty/Dust (94).jpg;Dusty/Dust (96).jpg,Dusty,False,kept
+split_group,Physical-Damage/Physical (23).jpg,2,Physical-Damage/Physical (23).jpg;Physical-Damage/Physical (34).jpg,Physical-Damage,False,kept
+split_group,Snow-Covered/Snow (101).jpg,2,Snow-Covered/Snow (101).jpg;Snow-Covered/Snow (22).jpg,Snow-Covered,False,kept
+split_group,Snow-Covered/Snow (107).jpg,2,Snow-Covered/Snow (107).jpg;Snow-Covered/Snow (7).jpg,Snow-Covered,False,kept
+split_group,Snow-Covered/Snow (11).jpg,2,Snow-Covered/Snow (11).jpg;Snow-Covered/Snow (24).jpg,Snow-Covered,False,kept
+split_group,Snow-Covered/Snow (40).JPG,2,Snow-Covered/Snow (40).JPG;Snow-Covered/Snow (46).jpg,Snow-Covered,False,kept
+split_group,Snow-Covered/Snow (41).jpg,2,Snow-Covered/Snow (41).jpg;Snow-Covered/Snow (47).jpg,Snow-Covered,False,kept
+split_group,Snow-Covered/Snow (50).jpg,2,Snow-Covered/Snow (50).jpg;Snow-Covered/Snow (83).jpg,Snow-Covered,False,kept
+split_group,Snow-Covered/Snow (92).JPG,2,Snow-Covered/Snow (92).JPG;Snow-Covered/Snow (96).jpg,Snow-Covered,False,kept

@@ -1,0 +1,11 @@
+# What the raw image folder must contain.
+# Counted on 2026-11-28 from the dataset folder.
+root: data/raw/solar-panel-images/Faulty_solar_panel
+total_images: 885
+per_class:
+  Bird-drop: 207
+  Clean: 193
+  Dusty: 190
+  Electrical-damage: 103
+  Physical-Damage: 69
+  Snow-Covered: 123

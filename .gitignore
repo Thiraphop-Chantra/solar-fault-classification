@@ -1,0 +1,83 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Project-local download caches (Hugging Face, torch, Jupyter ...)
+.cache/
+
+# Data, models and outputs: large or re-creatable, kept out of git
+/data/
+/models/
+/output/
+/outputs/
+mlruns/
+wandb/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local worktrees
+.worktrees/
+
+# macOS / Windows junk
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# ---- Project additions (S0) ----
+# The extracted image folder must never be committed, wherever it sits
+/Faulty_solar_panel/
+
+# Images anywhere (dataset copies, figures, renders)
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[aA][vV][iI][fF]
+
+# Models, features, studies and other large re-creatable artefacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.joblib
+*.skops
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.parquet
+*.bin
+*.h5
+*.db
+*.sqlite3
+
+# Generated documents and archives
+*.pdf
+*.zip
+
+# Fonts are fetched (with checksums) by `uv run solar-fault fetch-assets`
+*.ttf
+*.otf
+*.ttc
+
+# Scratch work, fetched fonts and regenerable figures
+scratch/
+report/fonts/
+results/figures/

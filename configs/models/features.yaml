@@ -1,0 +1,56 @@
+# Feature sets for S2 (decision D21). Written and committed before any screening result.
+#
+# Every spec is computed per image, fits nothing to the data, and is cached in
+# data/processed/features/ (keyed by relpath and checked against the file's SHA-256).
+# The whole picture is squashed to the input size (no centre crop), so damage at the edges stays.
+#
+# Stage A1 is screened first. Stage A2's variants are then derived from the A1 ranking by the
+# recipe below, without any other choice: it is part of the pre-registration.
+
+specs:
+  # --- A1: pretrained backbones at their usual size, default pooling of each family ----------
+  - {stage: A1, kind: backbone, backbone: dinov2_vits14, img_size: 224, pooling: cls}
+  - {stage: A1, kind: backbone, backbone: dinov2_vits14_reg4, img_size: 224, pooling: cls}
+  - {stage: A1, kind: backbone, backbone: dinov2_vitb14, img_size: 224, pooling: cls}
+  - {stage: A1, kind: backbone, backbone: dinov3_vits16, img_size: 256, pooling: mean}
+  - {stage: A1, kind: backbone, backbone: dinov3_vitb16, img_size: 256, pooling: mean}
+  - {stage: A1, kind: backbone, backbone: dinov3_convnext_tiny, img_size: 224, pooling: avg}
+  - {stage: A1, kind: backbone, backbone: clip_vitb16, img_size: 224, pooling: cls}
+  - {stage: A1, kind: backbone, backbone: siglip2_vitb16, img_size: 224, pooling: map}
+  - {stage: A1, kind: backbone, backbone: convnext_tiny, img_size: 224, pooling: avg}
+  - {stage: A1, kind: backbone, backbone: efficientnet_b0, img_size: 224, pooling: avg}
+  - {stage: A1, kind: backbone, backbone: efficientnetv2_s, img_size: 300, pooling: avg}
+  - {stage: A1, kind: backbone, backbone: resnet50, img_size: 224, pooling: avg}
+  # VGG16 is the reference notebook's model; its "avg" is timm's fc6/fc7 pre-logits (4096-d).
+  - {stage: A1, kind: backbone, backbone: vgg16, img_size: 224, pooling: avg}
+  # --- A1: raw pixels and hand-crafted features ------------------------------------------------
+  - {stage: A1, kind: pixels, pixels: 16}
+  - {stage: A1, kind: pixels, pixels: 32}
+  - {stage: A1, kind: colour}
+  - {stage: A1, kind: texture}
+  - {stage: A1, kind: edges}
+  - {stage: A1, kind: concat, parts: [hand-colour, hand-texture, hand-edges]}
+
+a2_recipe:
+  # The top backbones by mean A1 screening accuracy over the five algorithms (each algorithm's
+  # best screening config on the feature set, by the selection rule).
+  top_backbones: 3
+  # One factor changed at a time from the A1 spec:
+  other_poolings:            # the family's other poolings
+    cls: [mean, cls+mean]
+    mean: [cls, cls+mean]
+    map: [mean, map+mean]
+    avg: []
+  double_size:               # only families trained above their A1 size get a 2x input
+    dinov2: 448
+    dinov3: 512
+  centre_view: true          # timm's centre crop instead of the squash (tests that choice)
+  flip: true                 # average of the picture and its mirror
+  # Then two more specs:
+  concat_top_two: true       # the two best A1 backbones' default specs side by side
+  combined: true             # the top backbone with the best level of each factor (by the
+                             # mean over the five algorithms; a factor that did not help keeps
+                             # its A1 level)
+
+ablation:
+  degrade: s160q70           # robustness check of the common-feature models (D28)

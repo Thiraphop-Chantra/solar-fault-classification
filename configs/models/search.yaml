@@ -1,0 +1,84 @@
+# Hyperparameter searches for S2 (decisions D20, D22, D23). Written and committed before any
+# search ran.
+#
+# Grid axes are listed in the order configs are generated. {logspace: [a, b, n]} means n values
+# from 10^a to 10^b (6 significant digits); it may sit inside a list with plain values.
+# Every config is scored by 5-fold x 5-repeat grouped CV (S1's folds) on the 521 development
+# images: out-of-fold predictions pooled per repeat, averaged over the repeats.
+
+seed: 20261215               # runtime.MAIN_SEED: every model's random_state and the TPE sampler
+test_train_ratio: 0.25       # validation/training size in 5-fold CV, for the corrected SE
+n_jobs: 4                    # worker processes; results are identical for any number
+
+selection:
+  # 1. best = highest mean OOF accuracy over the 5 repeats (accuracy is what is graded)
+  # 2. tied = mean paired fold-accuracy difference to the best <= its corrected SE
+  #    (Nadeau-Bengio; one-SE window over the 25 folds)
+  # 3. among tied: highest mean balanced accuracy (protects the small classes)
+  # 4. exact ties: canonical order (sorted JSON of the config), never trial numbers
+  primary: accuracy
+  tie_window: corrected_se
+  tie_break: balanced_accuracy
+  top_features: 2            # tuning runs on the best feature set and the best from another
+                             # backbone or feature family
+  edge_extension: 2          # a chosen value on a numeric grid edge: that axis gets two more
+                             # steps beyond it, once, crossed with the entry's other axes
+
+screening:                   # the same small grid for every feature set
+  logreg: {prep: [std], C: [0.001, 0.01, 0.1, 1.0], class_weight: [null, balanced]}
+  svm:
+    - {prep: [std], kernel: [rbf], C: [1.0, 10.0, 100.0], gamma_mult: [1.0],
+       class_weight: [null, balanced]}
+    - {prep: [std], kernel: [linear], C: [0.001, 0.01, 0.1], class_weight: [null, balanced]}
+  knn:
+    - {prep: [l2], metric: [cosine], k: [1, 5, 9, 15], weights: [distance]}
+    - {prep: [std], metric: [euclidean], k: [1, 5, 9, 15], weights: [distance]}
+  dtree: {prep: [none, std+pca16, std+pca64], criterion: [gini], ccp_alpha: [0.0, 0.001, 0.01],
+          class_weight: [null, balanced]}
+  mlp: {prep: [std], hidden: [[256]], activation: [relu], alpha: [0.0001, 0.01], lr: [0.001],
+        batch: [64], epochs: [100], class_weight: [null, balanced]}
+
+tuning:                      # one study per (algorithm, feature set)
+  logreg:                    # grid: the validation curve over C
+    {prep: [std, l2+std], C: {logspace: [-4, 2, 13]}, class_weight: [null, balanced]}
+  svm:                       # grid: the C x gamma heatmap (gamma = gamma_mult / input dimension)
+    - {prep: [std], kernel: [rbf], C: {logspace: [-1, 3, 9]}, gamma_mult: {logspace: [-2, 1, 7]},
+       class_weight: [null, balanced]}
+    - {prep: [std], kernel: [linear], C: {logspace: [-4, 0, 9]}, class_weight: [null, balanced]}
+  knn:                       # grid
+    - {prep: [l2], metric: [cosine], k: [1, 2, 3, 4, 5, 7, 9, 11, 15, 21, 31],
+       weights: [uniform, distance]}
+    - {prep: [std, std+pca64, std+pca64w], metric: [euclidean],
+       k: [1, 2, 3, 4, 5, 7, 9, 11, 15, 21, 31], weights: [uniform, distance]}
+  dtree:                     # grid: CART grown fully, pruned by cost-complexity
+    {prep: [none, std+pca8, std+pca16, std+pca32, std+pca64], criterion: [gini, entropy],
+     ccp_alpha: [0.0, {logspace: [-4, -1, 13]}], class_weight: [null, balanced]}
+  mlp:                       # TPE (9 mixed parameters)
+    method: tpe
+    n_trials_max: 100
+    pilot_trials: 5          # the trial count is the largest that fits the budget at the
+    budget_hours: 2.5        # pilot's mean time per trial (set by time, never by results)
+    extension: {last_fraction: 0.2, extra_fraction: 0.5}   # best trial in the last 20 %: +50 %
+    space:
+      prep: [std, std+pca256]
+      n_layers: [1, 2]
+      width: [64, 128, 256, 512]
+      alpha: {log_uniform: [1.0e-6, 1.0]}
+      lr: {log_uniform: [1.0e-4, 3.0e-3]}
+      batch: [32, 64, 128]
+      activation: [relu, tanh]
+      epochs: {int: [50, 300, 10]}
+      class_weight: [null, balanced]
+
+early_check:                 # after screening, before tuning (D22)
+  leakage_pairs: 24          # most similar cross-group pairs per top backbone, not yet judged
+  confident_error_p: 0.1     # both best screening LR and k-NN give p(label) < 0.1 out of fold
+
+shortcuts:
+  min_lift: 2.0              # strong links from S1's dev-only lift table
+  min_count: 5
+  min_cell: 5                # smaller cells are listed image by image, without an interval
+  n_boot: 1000
+
+bootstrap:
+  n_boot: 2000               # group-bootstrap draws for the validation intervals

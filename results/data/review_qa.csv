@@ -1,0 +1,10 @@
+group,n,decision_changed,change_rate,tags_changed
+tool_flag,132,7,0.053,3
+control,132,2,0.0152,5
+own_note,95,12,0.1263,9
+tool_flag_without_own_note,99,3,0.0303,2
+control_without_own_note,117,1,0.0085,1
+cleanlab,61,3,0.0492,1
+datalab_outlier,26,0,0.0,0
+clip_disagree_top40,40,3,0.075,2
+clip_not_pv,22,1,0.0455,1

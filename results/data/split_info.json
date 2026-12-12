@@ -1,0 +1,12 @@
+{
+  "seed": 20261268,
+  "class_dev": 0.5337,
+  "tag_dev": 0.006722,
+  "ks": 0.042798,
+  "seeds_tried": 200,
+  "seeds_within_one_image": 200,
+  "fingerprint": "78ef0e26dfb7cb09",
+  "n_train": 521,
+  "n_test": 131,
+  "frozen_fingerprint": "78ef0e26dfb7cb09"
+}

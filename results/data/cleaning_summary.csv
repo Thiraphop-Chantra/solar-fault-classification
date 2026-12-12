@@ -1,0 +1,8 @@
+class,raw_files,exact_copies_removed,near_copies_removed,excluded_R1,excluded_R2,excluded_R3,excluded_R5,excluded_R6,relabelled_out,relabelled_in,final_kept
+Bird-drop,207,36,60,0,0,0,5,0,1,1,106
+Clean,193,7,9,0,1,0,2,0,1,2,175
+Dusty,190,7,7,0,0,0,1,4,2,1,170
+Electrical-damage,103,11,20,0,0,0,0,0,0,0,72
+Physical-Damage,69,4,25,0,0,0,0,0,1,1,40
+Snow-Covered,123,10,23,0,0,0,1,0,0,0,89
+all,885,75,144,0,1,0,9,4,5,5,652

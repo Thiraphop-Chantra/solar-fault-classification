@@ -1,0 +1,6 @@
+signal,threshold_90pct_same_photo,usable_for_a,recall_same_photo,recall_same_scene,false_rate_s1_different,cross_pairs_passing,dev_pairs_passing,recall_crop40_50,recall_rotate10,recall_perspective,recall_colour,recall_small_jpeg_q30,recall_crop_colour
+clip,0.866996,False,0.904523,0.753846,0.534141,17952,19771,1,0.95,1,0.933333,0.183333,0.766667
+ncc,0.224251,False,0.904523,0.707692,0.432819,35745,39388,0.65,0.95,0.933333,1,1,0.9
+whash,20,False,0.919598,0.461538,0.384361,28493,32391,0.616667,0.966667,0.933333,1,1,0.833333
+orb,145,True,0.904523,0.107692,0.00110132,0,1,0.7,1,1,1,0.9,0.966667
+any,,,0.904523,,,,,0.7,1,1,1,0.9,0.966667

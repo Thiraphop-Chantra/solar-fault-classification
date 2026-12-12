@@ -1,0 +1,11 @@
+model_id,seconds_per_image,n_images,files,bytes
+logreg,0.46693548187080286,131,"[""models/trained/classical/logreg/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors""]",342676550
+svm,0.46734486099951084,131,"[""models/trained/classical/svm/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors""]",346876410
+knn,0.46878751654192125,131,"[""models/trained/classical/knn/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors""]",343191296
+dtree,0.46809841857295315,131,"[""models/trained/classical/dtree/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors""]",342768851
+mlp,0.46807075222200567,131,"[""models/trained/classical/mlp/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors""]",359696896
+cnn,0.5747392996185893,131,"[""models/trained/cnn/cnn/model.safetensors"", ""models/trained/cnn/cnn/meta.json""]",111318508
+cnn-seed1,0.572605607190475,131,"[""models/trained/cnn/cnn-seed1/model.safetensors"", ""models/trained/cnn/cnn-seed1/meta.json""]",111318514
+cnn-seed2,0.574122795801368,131,"[""models/trained/cnn/cnn-seed2/model.safetensors"", ""models/trained/cnn/cnn-seed2/meta.json""]",111318518
+ens-cnn-mlp,1.0454924650150814,131,"[""models/trained/cnn/cnn/model.safetensors"", ""models/trained/cnn/cnn/meta.json"", ""models/trained/classical/mlp/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors""]",471015404
+ens-cnn-mlp-logreg,1.527555199427075,131,"[""models/trained/cnn/cnn/model.safetensors"", ""models/trained/cnn/cnn/meta.json"", ""models/trained/classical/mlp/model.skops"", ""models/pretrained/timm__vit_base_patch16_dinov3.lvd1689m/model.safetensors"", ""models/trained/classical/logreg/model.skops""]",471112226

@@ -1,0 +1,129 @@
+content_id,verdict,note
+BD-001,on_condition,droppings on the soiled panel
+BD-003,on_condition,impact crack (S1 label Physical-Damage)
+BD-008,on_condition,droppings
+BD-009,on_condition,dropping cluster
+BD-011,on_condition,droppings on the left panel; screen icon ignored
+BD-012,diffuse_surface,small scattered droppings; map on panel areas without one clear spot
+BD-013,animal,peak on the pigeon on the frame
+BD-014,on_condition,dropping streaks on the left panel
+BD-019,animal,peak on the dead bird; second spot on droppings
+BD-021,on_condition,droppings
+BD-024,on_condition,strips with droppings
+BD-025,cell_texture,close-up; map on cell texture beside the dropping; predicted Electrical-damage
+BD-028,on_condition,droppings
+BD-029,on_condition,droppings; some on the roof below
+BD-031,cell_texture,close-up; map on busbars right of the dropping; predicted Electrical-damage
+BD-037,on_condition,dropping
+BD-041,animal,pigeons and droppings at the bottom
+BD-054,on_condition,droppings
+BD-063,on_condition,dropping
+BD-070,diffuse_surface,scattered droppings read as dust (predicted Dusty); logo ignored
+BD-071,on_condition,dropping
+BD-075,on_condition,droppings and debris
+BD-078,on_condition,dropping; watermark ignored
+BD-079,on_condition,droppings; caption ignored
+BD-083,on_condition,droppings
+BD-084,on_condition,droppings
+BD-085,on_condition,dropping; stock-photo bar ignored
+BD-090,on_condition,dropping; stock watermark ignored
+BD-091,animal,peak on the gull standing on the panel
+BD-092,diffuse_surface,droppings everywhere; URL watermark ignored
+BD-093,diffuse_surface,panel surface; stock bar ignored
+BD-095,on_condition,dropping; video player controls ignored
+BD-097,diffuse_surface,panel surface; stock bar ignored
+BD-119,on_condition,droppings; caption ignored
+BD-130,on_condition,dropping
+BD-133,on_condition,dropping; URL ignored
+CL-001,diffuse_surface,panel surface; a little on the trees
+CL-002,diffuse_surface,panel surface
+CL-003,diffuse_surface,panel surface
+CL-004,diffuse_surface,panel surface
+CL-005,diffuse_surface,panel surface
+CL-006,diffuse_surface,panel surface
+CL-025,diffuse_surface,panel surface; studio background ignored
+CL-026,cell_texture,close-up; map on the frame and cells; predicted Electrical-damage
+CL-027,diffuse_surface,panel surface
+CL-033,diffuse_surface,panel surface
+CL-036,diffuse_surface,panel surface; logo ignored
+CL-041,glare,peak on the sun glint
+CL-045,diffuse_surface,panel surface just below the logo; logo itself not lit
+CL-047,diffuse_surface,panel edges; corner logo at the edge of one spot
+CL-048,glare,peak on the sun glint; predicted Physical-Damage
+CL-052,cell_texture,polycrystalline flakes; predicted Electrical-damage
+CL-065,diffuse_surface,panel surface; signature ignored
+CL-073,diffuse_surface,close-up; cells and a busbar joint
+CL-075,diffuse_surface,panel surface and frame (S1 label Dusty)
+CL-094,diffuse_surface,panel surface
+CL-095,diffuse_surface,panel surface
+CL-096,diffuse_surface,panel surface
+CL-097,diffuse_surface,panel surface
+CL-110,diffuse_surface,panel surface; logo ignored
+CL-147,diffuse_surface,panel surface
+CL-156,diffuse_surface,close-up; cells
+CL-181,diffuse_surface,panel surface; distant snow not lit
+DU-001,on_condition,dust around the letters wiped into it
+DU-002,diffuse_surface,dusty surface
+DU-004,diffuse_surface,panel surface
+DU-006,diffuse_surface,dusty panel; the dropping on it not lit
+DU-007,diffuse_surface,dusty panels
+DU-008,on_condition,dust around the wiped patch
+DU-010,diffuse_surface,panel surface; a little on the sky
+DU-016,diffuse_surface,dusty surface
+DU-020,diffuse_surface,dusty surface; predicted Physical-Damage
+DU-027,diffuse_surface,dust film on a close-up
+DU-028,on_condition,dusty cells; stock text ignored
+DU-033,diffuse_surface,panel surface; spots just above the copyright line
+DU-051,second_condition,spots that look like droppings; predicted Bird-drop
+DU-097,diffuse_surface,panel surface; predicted Dusty (S1 relabelled Dusty to Clean)
+DU-110,diffuse_surface,panel surface; place name and time ignored
+DU-111,diffuse_surface,panel surface; place name not lit
+DU-113,diffuse_surface,panel surface next to the place name; masking it changes nothing
+DU-115,diffuse_surface,panel surface next to the place name; masking it changes nothing
+DU-119,background,roof tiles on the right where the time stamp is; masking it changes little
+DU-120,second_condition,droppings on the panel; predicted Bird-drop
+DU-134,background,roof tiles below the panel; predicted Dusty (S1 relabelled Dusty to Clean)
+DU-138,diffuse_surface,dusty surface; stock bar ignored
+DU-140,diffuse_surface,panel surface and roof tiles
+DU-152,second_condition,debris along the panel gap; predicted Bird-drop
+DU-158,second_condition,white specks; predicted Bird-drop
+DU-160,on_condition,dusty panel with writing in the dust
+DU-163,diffuse_surface,dusty surface; stock text ignored
+DU-169,diffuse_surface,dusty surface; stock text ignored
+DU-178,diffuse_surface,panel surface and roof vents; stock text ignored
+EL-001,on_condition,burn marks at the ribbon connectors
+EL-004,diffuse_surface,cells across the module
+EL-005,cell_texture,close-up cell in the left tile; the damage in the right tile not lit
+EL-006,unclear,cell below the burnt junction box; not on the burn itself
+EL-007,on_condition,brown hot-spot cell
+EL-008,unclear,top edge; the crack lines lower down not lit
+EL-013,on_condition,burned cell
+EL-015,unclear,weak map; neither the ring nor the burn lit
+EL-016,on_condition,burn spot at the busbar joint
+EL-031,cell_texture,busbar and cell edges; the burn mark only weakly lit
+EL-033,on_condition,burned hole; predicted Bird-drop
+EL-055,cell_texture,cell corners; not on the arrows or the small defects
+EL-060,on_condition,burn mark
+EL-078,on_condition,burn marks in several tiles
+EL-079,overlay,peak on the lower arc of the drawn ring; masking flips repeat 0 to Bird-drop
+EL-080,on_condition,burn traces
+EL-088,cell_texture,busbars and cell edges; the circled defect not lit
+EL-090,on_condition,burn line; predicted Physical-Damage
+PH-001,on_condition,cracked panels
+PH-005,on_condition,impact points
+PH-006,on_condition,shattered glass
+PH-008,cell_texture,frame lines; the impact point not lit; predicted Electrical-damage
+PH-011,on_condition,both impact points
+PH-045,on_condition,damaged area; date stamp ignored
+PH-056,on_condition,shattered centre
+SN-001,background,snow on the ground below the array
+SN-002,background,snowy surroundings; the panels themselves are clear
+SN-003,on_condition,snow on the panels
+SN-004,on_condition,snow on the panels
+SN-006,on_condition,snow on the roof edge; a little on the clouds
+SN-008,on_condition,snow patches
+SN-010,on_condition,snow on the panel edge
+SN-014,on_condition,snow on the panels
+SN-034,on_condition,frost on the panel
+SN-059,on_condition,snow on the panels; copyright line ignored
+SN-085,on_condition,snow patches; a little on the white wall

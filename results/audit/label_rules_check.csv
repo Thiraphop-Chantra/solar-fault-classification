@@ -1,0 +1,21 @@
+item,expected,found,pass,note
+review rows (unique contents),792,792,True,
+decision/rule pairs outside the rules' allowed set,0,0,True,
+relabels whose final label equals the folder label or is empty,0,0,True,
+relabelled contents,5,5,True,BD-003 Bird-drop->Physical-Damage; CL-075 Clean->Dusty; DU-097 Dusty->Clean; DU-134 Dusty->Clean; PH-029 Physical-Damage->Bird-drop
+excluded contents,13,13,True,
+file statuses kept/copy/excluded,652/219/14,652/219/14,True,
+copies whose target is not a kept file,0,0,True,
+copies whose final label differs from their kept file,0,0,True,
+kept files without split or group,0,0,True,
+excluded files with a split,0,0,True,
+files covered by a review row (directly or as an exact duplicate),885,885,True,
+files whose final label differs from their content's decided label,0,0,True,
+files of excluded contents = excluded files,"['Bird-drop/Bird (117).jpg', 'Bird-drop/Bird (177).jpg', 'Bird-drop/Bird (77).jpg', 'Bird-drop/New/13.JPG', 'Bird-drop/New/14.JPG', 'Clean/Clean (20).jpg', 'Clean/Clean (41).jpg', 'Clean/Clean (44).jpg', 'Dusty/Dust (18).jpg', 'Dusty/Dust (33).jpg', 'Dusty/Dust (40).jpg', 'Dusty/Dust (77).jpg', 'Dusty/Dust (79).jpg', 'Snow-Covered/Snow (80).jpg']","['Bird-drop/Bird (117).jpg', 'Bird-drop/Bird (177).jpg', 'Bird-drop/Bird (77).jpg', 'Bird-drop/New/13.JPG', 'Bird-drop/New/14.JPG', 'Clean/Clean (20).jpg', 'Clean/Clean (41).jpg', 'Clean/Clean (44).jpg', 'Dusty/Dust (18).jpg', 'Dusty/Dust (33).jpg', 'Dusty/Dust (40).jpg', 'Dusty/Dust (77).jpg', 'Dusty/Dust (79).jpg', 'Snow-Covered/Snow (80).jpg']",True,
+kept Clean images tagged multi,0,0,True,
+photo groups whose kept file differs from the R8/R9 order,0,0,True,
+our components vs split groups: groups split or merged differently,0,2,False,570 components vs 574 groups over 652 kept files
+our components spanning train and test,0,0,True,
+components (with copies and excluded files) holding both train and test files,0,0,True,
+our components split across CV folds (5 repeats),0,9,False,
+train/test counts per class (D18),"{'Bird-drop': (85, 21), 'Clean': (140, 35), 'Dusty': (136, 34), 'Electrical-damage': (57, 15), 'Physical-Damage': (32, 8), 'Snow-Covered': (71, 18)}","{'Bird-drop': (85, 21), 'Clean': (140, 35), 'Dusty': (136, 34), 'Electrical-damage': (57, 15), 'Physical-Damage': (32, 8), 'Snow-Covered': (71, 18)}",True,

@@ -1,0 +1,32 @@
+model_id: logreg
+algorithm: logreg
+track: own
+aliases:
+- logreg-common
+feature_key: dinov3_vitb16@512/centre/cls+mean/flip
+feature:
+  kind: backbone
+  backbone: dinov3_vitb16
+  img_size: 512
+  view: centre
+  pooling: cls+mean
+  flip: true
+config:
+  algorithm: logreg
+  feature: dinov3_vitb16@512/centre/cls+mean/flip
+  prep: std
+  C: 1.0
+  class_weight: balanced
+prob_quality: model
+evidence:
+  acc_mean: 0.892130518234165
+  acc_sd: 0.007104320738319304
+  bacc_mean: 0.8910870927318296
+  f1_mean: 0.8879611359952907
+  trial_hash: 5a92b3ff58a59f12
+  best_hash: 90eabf3cd38903e8
+  best_acc_mean: 0.8940499040307103
+  tie_set_size: 37
+frozen:
+  date: '2026-11-29'
+  git_commit: d53540f

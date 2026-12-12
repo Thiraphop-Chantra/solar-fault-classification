@@ -1,0 +1,3 @@
+condition,views,accuracy_mean,false_electrical_rate,pred_electrical_share
+normal,centre-x1.15 + centre-flip-x1.15,0.8932821497120921,0.015517241379310345,0.11170825335892515
+degraded_s160q70,centre-deg + centre-flip-deg,0.8644913627639156,0.025,0.12168905950095969

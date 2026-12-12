@@ -1,0 +1,39 @@
+model_id: mlp
+algorithm: mlp
+track: own
+aliases:
+- mlp-common
+feature_key: dinov3_vitb16@512/centre/cls+mean/flip
+feature:
+  kind: backbone
+  backbone: dinov3_vitb16
+  img_size: 512
+  view: centre
+  pooling: cls+mean
+  flip: true
+config:
+  algorithm: mlp
+  feature: dinov3_vitb16@512/centre/cls+mean/flip
+  prep: std
+  alpha: 3.016699497023789e-05
+  lr: 0.0008983261899866162
+  batch: 128
+  activation: tanh
+  epochs: 270
+  class_weight: balanced
+  hidden:
+  - 512
+  - 512
+prob_quality: model
+evidence:
+  acc_mean: 0.8975047984644913
+  acc_sd: 0.004622493120457699
+  bacc_mean: 0.9011814462627156
+  f1_mean: 0.8937276801801902
+  trial_hash: 30ca33d0f80f165f
+  best_hash: 5c12727d66ae1a36
+  best_acc_mean: 0.9024952015355087
+  tie_set_size: 82
+frozen:
+  date: '2026-11-29'
+  git_commit: d53540f

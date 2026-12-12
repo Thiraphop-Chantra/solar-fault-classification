@@ -1,0 +1,11 @@
+positives,n,orb_low,c_top2,b_first,union
+S1 same_photo,199,0.9799,0.7136,0.9799,0.9899
+S1 same_scene,65,0.3077,0.4308,0.3385,0.5692
+S1 unsure,60,0.1,0.25,0.1167,0.3167
+"synthetic, all",360,0.9917,0.7167,0.9944,1
+"synthetic, crop40_50",60,0.95,0.95,0.9667,1
+"synthetic, rotate10",60,1,0.8167,1,1
+"synthetic, perspective",60,1,0.9,1,1
+"synthetic, colour",60,1,0.85,1,1
+"synthetic, small_jpeg_q30",60,1,0.1667,1,1
+"synthetic, crop_colour",60,1,0.6167,1,1

@@ -1,0 +1,7 @@
+ensemble,temperature_fit,accuracy_mean,balanced_accuracy_mean
+ens-cnn-mlp,as_saved,0.917083,0.917877
+ens-cnn-mlp,other_repeats_minus_fold,0.917083,0.918673
+ens-cnn-mlp,same_repeat_other_folds,0.916315,0.917394
+ens-cnn-mlp-logreg,as_saved,0.910173,0.912705
+ens-cnn-mlp-logreg,other_repeats_minus_fold,0.910557,0.912950
+ens-cnn-mlp-logreg,same_repeat_other_folds,0.909789,0.912467

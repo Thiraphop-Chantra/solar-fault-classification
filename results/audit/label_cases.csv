@@ -1,0 +1,4 @@
+content_id,relpath,split,label,s1_rule,s1_tags,issue
+EL-054,Electrical-damage/Electrical (54).jpg,test,Electrical-damage,R4,composite,"breaks R3: a two-photo composite whose left photo shows no Electrical-damage sign; R3 keeps a composite only when every photo shows the class, so it should have been excluded"
+DU-172,Dusty/Dust (178).jpg,test,Dusty,R4,,"R4 tag only: round droppings-like spots besides the dust, kept as Dusty (correct) but without the multi tag"
+BD-137,Bird-drop/Bird (189).jpg,test,Bird-drop,R4,watermark,"R4 tag only: dust film besides the droppings, kept as Bird-drop (correct) but without the multi tag"

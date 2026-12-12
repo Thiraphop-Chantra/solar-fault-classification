@@ -1,0 +1,129 @@
+relpath,content_id,label,groups,verdict,note,pred,p_pred,correct
+Bird-drop/Bird (1).jpeg,BD-001,Bird-drop,per_class,on_condition,droppings on the soiled panel,Bird-drop,0.8726458549499512,True
+Bird-drop/Bird (3).jpeg,BD-003,Physical-Damage,per_class,on_condition,impact crack (S1 label Physical-Damage),Physical-Damage,0.8918817341327667,True
+Bird-drop/Bird (10).jpg,BD-008,Bird-drop,multi,on_condition,droppings,Bird-drop,0.8945133686065674,True
+Bird-drop/Bird (11).jpg,BD-009,Bird-drop,per_class,on_condition,dropping cluster,Bird-drop,0.8189815580844879,True
+Bird-drop/Bird (14).JPG,BD-011,Bird-drop,screenshot,on_condition,droppings on the left panel; screen icon ignored,Bird-drop,0.7225224077701569,True
+Bird-drop/Bird (15).JPG,BD-012,Bird-drop,per_class,diffuse_surface,small scattered droppings; map on panel areas without one clear spot,Bird-drop,0.8820824027061462,True
+Bird-drop/Bird (16).JPG,BD-013,Bird-drop,animal;screenshot,animal,peak on the pigeon on the frame,Bird-drop,0.7216418981552124,True
+Bird-drop/Bird (17).jpg,BD-014,Bird-drop,per_class,on_condition,dropping streaks on the left panel,Bird-drop,0.8768074810504913,True
+Bird-drop/Bird (24).JPG,BD-019,Bird-drop,animal,animal,peak on the dead bird; second spot on droppings,Bird-drop,0.899257630109787,True
+Bird-drop/Bird (26).JPG,BD-021,Bird-drop,per_class,on_condition,droppings,Bird-drop,0.8834583759307861,True
+Bird-drop/Bird (29).jpg,BD-024,Bird-drop,per_class,on_condition,strips with droppings,Bird-drop,0.9083533883094788,True
+Bird-drop/Bird (31).JPG,BD-025,Bird-drop,screenshot;closeup,cell_texture,close-up; map on cell texture beside the dropping; predicted Electrical-damage,Electrical-damage,0.9374666512012482,False
+Bird-drop/Bird (34).jpg,BD-028,Bird-drop,multi,on_condition,droppings,Bird-drop,0.9103480875492096,True
+Bird-drop/Bird (35).jpg,BD-029,Bird-drop,multi,on_condition,droppings; some on the roof below,Bird-drop,0.9126922488212585,True
+Bird-drop/Bird (37).jpg,BD-031,Bird-drop,closeup,cell_texture,close-up; map on busbars right of the dropping; predicted Electrical-damage,Electrical-damage,0.7321199178695679,False
+Bird-drop/Bird (49).jpg,BD-037,Bird-drop,closeup,on_condition,dropping,Bird-drop,0.8597449064254761,True
+Bird-drop/Bird (59).jpg,BD-041,Bird-drop,animal,animal,pigeons and droppings at the bottom,Bird-drop,0.8960079252719879,True
+Bird-drop/Bird (81).jpg,BD-054,Bird-drop,multi,on_condition,droppings,Bird-drop,0.9396073222160339,True
+Bird-drop/Bird (92).jpg,BD-063,Bird-drop,closeup,on_condition,dropping,Bird-drop,0.6761575937271118,True
+Bird-drop/Bird (100).jpg,BD-070,Bird-drop,watermark,diffuse_surface,scattered droppings read as dust (predicted Dusty); logo ignored,Dusty,0.6656228601932526,False
+Bird-drop/Bird (101).jpg,BD-071,Bird-drop,closeup,on_condition,dropping,Bird-drop,0.894804984331131,True
+Bird-drop/Bird (105).jpg,BD-075,Bird-drop,multi,on_condition,droppings and debris,Bird-drop,0.8483580946922302,True
+Bird-drop/Bird (108).jpg,BD-078,Bird-drop,watermark,on_condition,dropping; watermark ignored,Bird-drop,0.5959649682044983,True
+Bird-drop/Bird (109).jpg,BD-079,Bird-drop,watermark,on_condition,droppings; caption ignored,Bird-drop,0.8224619925022125,True
+Bird-drop/Bird (113).jpg,BD-083,Bird-drop,multi,on_condition,droppings,Bird-drop,0.8773937225341797,True
+Bird-drop/Bird (114).jpg,BD-084,Bird-drop,multi,on_condition,droppings,Bird-drop,0.511110320687294,True
+Bird-drop/Bird (115).jpg,BD-085,Bird-drop,watermark;multi,on_condition,dropping; stock-photo bar ignored,Bird-drop,0.5661866962909698,True
+Bird-drop/Bird (123).jpg,BD-090,Bird-drop,watermark;closeup,on_condition,dropping; stock watermark ignored,Bird-drop,0.7122532427310944,True
+Bird-drop/Bird (124).jpg,BD-091,Bird-drop,animal,animal,peak on the gull standing on the panel,Bird-drop,0.8934508264064789,True
+Bird-drop/Bird (125).jpg,BD-092,Bird-drop,watermark,diffuse_surface,droppings everywhere; URL watermark ignored,Bird-drop,0.9345481991767883,True
+Bird-drop/Bird (126).jpg,BD-093,Bird-drop,watermark,diffuse_surface,panel surface; stock bar ignored,Bird-drop,0.8246818482875824,True
+Bird-drop/Bird (128).jpg,BD-095,Bird-drop,screenshot,on_condition,dropping; video player controls ignored,Bird-drop,0.8552286624908447,True
+Bird-drop/Bird (131).jpg,BD-097,Bird-drop,watermark,diffuse_surface,panel surface; stock bar ignored,Bird-drop,0.5692468732595444,True
+Bird-drop/Bird (166).jpg,BD-119,Bird-drop,watermark,on_condition,droppings; caption ignored,Bird-drop,0.8992222547531128,True
+Bird-drop/Bird (179).JPG,BD-130,Bird-drop,closeup,on_condition,dropping,Bird-drop,0.812169075012207,True
+Bird-drop/Bird (185).jpg,BD-133,Bird-drop,watermark,on_condition,dropping; URL ignored,Bird-drop,0.8054809868335724,True
+Clean/Clean (1).jpeg,CL-001,Clean,per_class,diffuse_surface,panel surface; a little on the trees,Clean,0.9084978103637695,True
+Clean/Clean (2).jpg,CL-002,Clean,per_class,diffuse_surface,panel surface,Clean,0.9175547361373901,True
+Clean/Clean (3).jpg,CL-003,Clean,per_class,diffuse_surface,panel surface,Clean,0.9276920855045319,True
+Clean/Clean (4).jpg,CL-004,Clean,per_class,diffuse_surface,panel surface,Clean,0.8942797780036926,True
+Clean/Clean (5).jpg,CL-005,Clean,per_class,diffuse_surface,panel surface,Clean,0.8213260769844055,True
+Clean/Clean (6).jpg,CL-006,Clean,per_class,diffuse_surface,panel surface,Clean,0.4277784526348114,True
+Clean/Clean (25).jpg,CL-025,Clean,studio,diffuse_surface,panel surface; studio background ignored,Clean,0.909520298242569,True
+Clean/Clean (26).jpg,CL-026,Clean,closeup,cell_texture,close-up; map on the frame and cells; predicted Electrical-damage,Electrical-damage,0.42782023549079895,False
+Clean/Clean (27).jpg,CL-027,Clean,studio,diffuse_surface,panel surface,Clean,0.7989501059055328,True
+Clean/Clean (34).jpg,CL-033,Clean,watermark,diffuse_surface,panel surface,Clean,0.44294504821300507,True
+Clean/Clean (37).jpg,CL-036,Clean,watermark,diffuse_surface,panel surface; logo ignored,Clean,0.8988384306430817,True
+Clean/Clean (42).jpg,CL-041,Clean,closeup,glare,peak on the sun glint,Clean,0.3718031495809555,True
+Clean/Clean (46).jpg,CL-045,Clean,watermark,diffuse_surface,panel surface just below the logo; logo itself not lit,Clean,0.9434384703636169,True
+Clean/Clean (48).jpg,CL-047,Clean,watermark,diffuse_surface,panel edges; corner logo at the edge of one spot,Clean,0.8999435901641846,True
+Clean/Clean (49).jpg,CL-048,Clean,closeup,glare,peak on the sun glint; predicted Physical-Damage,Physical-Damage,0.3069293200969696,False
+Clean/Clean (53).jpg,CL-052,Clean,closeup,cell_texture,polycrystalline flakes; predicted Electrical-damage,Electrical-damage,0.3023655116558075,False
+Clean/Clean (66).jpg,CL-065,Clean,watermark,diffuse_surface,panel surface; signature ignored,Clean,0.7446509003639221,True
+Clean/Clean (74).jpg,CL-073,Clean,closeup,diffuse_surface,close-up; cells and a busbar joint,Clean,0.6765292882919312,True
+Clean/Clean (76).jpg,CL-075,Dusty,per_class,diffuse_surface,panel surface and frame (S1 label Dusty),Dusty,0.7743181884288788,True
+Clean/Clean (97).jpg,CL-094,Clean,source,diffuse_surface,panel surface,Clean,0.8279013335704803,True
+Clean/Clean (98).jpg,CL-095,Clean,source,diffuse_surface,panel surface,Clean,0.8734066486358643,True
+Clean/Clean (99).jpg,CL-096,Clean,source,diffuse_surface,panel surface,Clean,0.7939939796924591,True
+Clean/Clean (100).jpg,CL-097,Clean,source,diffuse_surface,panel surface,Clean,0.7704663872718811,True
+Clean/Clean (113).jpg,CL-110,Clean,watermark,diffuse_surface,panel surface; logo ignored,Clean,0.8875605463981628,True
+Clean/Clean (151).jpg,CL-147,Clean,watermark,diffuse_surface,panel surface,Clean,0.9350314438343048,True
+Clean/Clean (162).jpg,CL-156,Clean,closeup,diffuse_surface,close-up; cells,Clean,0.7720922827720642,True
+Clean/Clean (189).jpg,CL-181,Clean,snow_scene,diffuse_surface,panel surface; distant snow not lit,Clean,0.9099953174591064,True
+Dusty/Dust (1).jpg,DU-001,Dusty,text,on_condition,dust around the letters wiped into it,Dusty,0.9440455734729767,True
+Dusty/Dust (2).jpg,DU-002,Dusty,per_class,diffuse_surface,dusty surface,Dusty,0.8707661330699921,True
+Dusty/Dust (4).jpg,DU-004,Dusty,per_class,diffuse_surface,panel surface,Dusty,0.8975255787372589,True
+Dusty/Dust (6).jpg,DU-006,Dusty,multi,diffuse_surface,dusty panel; the dropping on it not lit,Dusty,0.7654137015342712,True
+Dusty/Dust (7).jpg,DU-007,Dusty,per_class,diffuse_surface,dusty panels,Dusty,0.5781473815441132,True
+Dusty/Dust (8).jpg,DU-008,Dusty,per_class,on_condition,dust around the wiped patch,Dusty,0.550719752907753,True
+Dusty/Dust (10).jpg,DU-010,Dusty,per_class,diffuse_surface,panel surface; a little on the sky,Dusty,0.9446231126785278,True
+Dusty/Dust (16).jpg,DU-016,Dusty,watermark,diffuse_surface,dusty surface,Dusty,0.9377455413341522,True
+Dusty/Dust (20).jpg,DU-020,Dusty,watermark,diffuse_surface,dusty surface; predicted Physical-Damage,Physical-Damage,0.3769204765558243,False
+Dusty/Dust (29).jpg,DU-027,Dusty,closeup,diffuse_surface,dust film on a close-up,Dusty,0.8665373623371124,True
+Dusty/Dust (30).jpg,DU-028,Dusty,watermark,on_condition,dusty cells; stock text ignored,Dusty,0.6693586707115173,True
+Dusty/Dust (36).jpg,DU-033,Dusty,watermark,diffuse_surface,panel surface; spots just above the copyright line,Dusty,0.6771514713764191,True
+Dusty/Dust (54).jpg,DU-051,Dusty,multi,second_condition,spots that look like droppings; predicted Bird-drop,Bird-drop,0.5626415312290192,False
+Dusty/Dust (101).jpg,DU-097,Clean,source,diffuse_surface,panel surface; predicted Dusty (S1 relabelled Dusty to Clean),Dusty,0.9416320323944092,False
+Dusty/Dust (114).jpg,DU-110,Dusty,text,diffuse_surface,panel surface; place name and time ignored,Dusty,0.7583141922950745,True
+Dusty/Dust (115).jpg,DU-111,Dusty,text,diffuse_surface,panel surface; place name not lit,Dusty,0.8421714603900909,True
+Dusty/Dust (117).jpg,DU-113,Dusty,text,diffuse_surface,panel surface next to the place name; masking it changes nothing,Dusty,0.8776624202728271,True
+Dusty/Dust (119).jpg,DU-115,Dusty,text,diffuse_surface,panel surface next to the place name; masking it changes nothing,Dusty,0.9630358219146729,True
+Dusty/Dust (123).jpg,DU-119,Dusty,text,background,roof tiles on the right where the time stamp is; masking it changes little,Dusty,0.6873790621757507,True
+Dusty/Dust (124).jpg,DU-120,Dusty,multi,second_condition,droppings on the panel; predicted Bird-drop,Bird-drop,0.8782310485839844,False
+Dusty/Dust (138).jpg,DU-134,Clean,source,background,roof tiles below the panel; predicted Dusty (S1 relabelled Dusty to Clean),Dusty,0.89262455701828,False
+Dusty/Dust (142).jpg,DU-138,Dusty,watermark,diffuse_surface,dusty surface; stock bar ignored,Dusty,0.873729795217514,True
+Dusty/Dust (144).jpg,DU-140,Dusty,multi,diffuse_surface,panel surface and roof tiles,Dusty,0.4961157292127609,True
+Dusty/Dust (156).jpg,DU-152,Dusty,multi,second_condition,debris along the panel gap; predicted Bird-drop,Bird-drop,0.6201083362102509,False
+Dusty/Dust (162).jpg,DU-158,Dusty,multi,second_condition,white specks; predicted Bird-drop,Bird-drop,0.8513288795948029,False
+Dusty/Dust (164).jpg,DU-160,Dusty,text,on_condition,dusty panel with writing in the dust,Dusty,0.9158726930618286,True
+Dusty/Dust (168).jpg,DU-163,Dusty,watermark,diffuse_surface,dusty surface; stock text ignored,Dusty,0.4872511476278305,True
+Dusty/Dust (175).jpg,DU-169,Dusty,watermark,diffuse_surface,dusty surface; stock text ignored,Dusty,0.5951930284500122,True
+Dusty/Dust (185).jpg,DU-178,Dusty,watermark,diffuse_surface,panel surface and roof vents; stock text ignored,Dusty,0.9034642577171326,True
+Electrical-damage/Electrical (1).jpg,EL-001,Electrical-damage,per_class,on_condition,burn marks at the ribbon connectors,Electrical-damage,0.636573851108551,True
+Electrical-damage/Electrical (2).png,EL-004,Electrical-damage,text,diffuse_surface,cells across the module,Electrical-damage,0.8756234049797058,True
+Electrical-damage/Electrical (3).JPG,EL-005,Electrical-damage,composite,cell_texture,close-up cell in the left tile; the damage in the right tile not lit,Electrical-damage,0.9391459226608276,True
+Electrical-damage/Electrical (4).JPG,EL-006,Electrical-damage,per_class,unclear,cell below the burnt junction box; not on the burn itself,Electrical-damage,0.621922641992569,True
+Electrical-damage/Electrical (4).png,EL-007,Electrical-damage,per_class,on_condition,brown hot-spot cell,Electrical-damage,0.56499183177948,True
+Electrical-damage/Electrical (5).jpg,EL-008,Electrical-damage,per_class,unclear,top edge; the crack lines lower down not lit,Electrical-damage,0.9357954263687134,True
+Electrical-damage/Electrical (10).jpg,EL-013,Electrical-damage,per_class,on_condition,burned cell,Electrical-damage,0.9258626997470856,True
+Electrical-damage/Electrical (12).jpg,EL-015,Electrical-damage,annotation,unclear,weak map; neither the ring nor the burn lit,Electrical-damage,0.5818478763103485,True
+Electrical-damage/Electrical (13).jpg,EL-016,Electrical-damage,per_class,on_condition,burn spot at the busbar joint,Electrical-damage,0.799979567527771,True
+Electrical-damage/Electrical (28).jpg,EL-031,Electrical-damage,studio,cell_texture,busbar and cell edges; the burn mark only weakly lit,Electrical-damage,0.9044413566589355,True
+Electrical-damage/Electrical (31).jpg,EL-033,Electrical-damage,composite,on_condition,burned hole; predicted Bird-drop,Bird-drop,0.9491957724094391,False
+Electrical-damage/Electrical (55).jpg,EL-055,Electrical-damage,annotation,cell_texture,cell corners; not on the arrows or the small defects,Electrical-damage,0.8973846435546875,True
+Electrical-damage/Electrical (60).jpg,EL-060,Electrical-damage,multi,on_condition,burn mark,Electrical-damage,0.7412276566028595,True
+Electrical-damage/Electrical (79).jpg,EL-078,Electrical-damage,composite,on_condition,burn marks in several tiles,Electrical-damage,0.9319896996021271,True
+Electrical-damage/Electrical (80).jpg,EL-079,Electrical-damage,annotation,overlay,peak on the lower arc of the drawn ring; masking flips repeat 0 to Bird-drop,Electrical-damage,0.7929848730564117,True
+Electrical-damage/Electrical (81).jpg,EL-080,Electrical-damage,composite,on_condition,burn traces,Electrical-damage,0.9506233632564545,True
+Electrical-damage/Electrical (95).jpg,EL-088,Electrical-damage,annotation;studio,cell_texture,busbars and cell edges; the circled defect not lit,Electrical-damage,0.9193728864192963,True
+Electrical-damage/Electrical (97).jpg,EL-090,Electrical-damage,multi,on_condition,burn line; predicted Physical-Damage,Physical-Damage,0.5036603808403015,False
+Physical-Damage/Physical (1).jpg,PH-001,Physical-Damage,per_class,on_condition,cracked panels,Physical-Damage,0.5480371713638306,True
+Physical-Damage/Physical (5).jpg,PH-005,Physical-Damage,per_class,on_condition,impact points,Physical-Damage,0.6743404865264893,True
+Physical-Damage/Physical (6).jpg,PH-006,Physical-Damage,per_class,on_condition,shattered glass,Physical-Damage,0.8839684724807739,True
+Physical-Damage/Physical (9).jpg,PH-008,Physical-Damage,per_class;closeup,cell_texture,frame lines; the impact point not lit; predicted Electrical-damage,Electrical-damage,0.3877119868993759,False
+Physical-Damage/Physical (12).jpg,PH-011,Physical-Damage,per_class,on_condition,both impact points,Physical-Damage,0.9508236050605774,True
+Physical-Damage/Physical (46).jpg,PH-045,Physical-Damage,text,on_condition,damaged area; date stamp ignored,Physical-Damage,0.8703242242336273,True
+Physical-Damage/Physical (59).jpg,PH-056,Physical-Damage,closeup,on_condition,shattered centre,Physical-Damage,0.8365597426891327,True
+Snow-Covered/Snow (1).jpg,SN-001,Snow-Covered,per_class,background,snow on the ground below the array,Snow-Covered,0.928661435842514,True
+Snow-Covered/Snow (2).jpg,SN-002,Snow-Covered,per_class,background,snowy surroundings; the panels themselves are clear,Snow-Covered,0.9119330048561096,True
+Snow-Covered/Snow (3).jpg,SN-003,Snow-Covered,per_class,on_condition,snow on the panels,Snow-Covered,0.8181203901767731,True
+Snow-Covered/Snow (4).jpg,SN-004,Snow-Covered,per_class,on_condition,snow on the panels,Snow-Covered,0.9143534302711487,True
+Snow-Covered/Snow (6).jpg,SN-006,Snow-Covered,watermark,on_condition,snow on the roof edge; a little on the clouds,Snow-Covered,0.9282106161117554,True
+Snow-Covered/Snow (8).jpg,SN-008,Snow-Covered,per_class,on_condition,snow patches,Snow-Covered,0.8619467318058014,True
+Snow-Covered/Snow (10).jpg,SN-010,Snow-Covered,per_class,on_condition,snow on the panel edge,Snow-Covered,0.9426717758178711,True
+Snow-Covered/Snow (14).jpg,SN-014,Snow-Covered,watermark,on_condition,snow on the panels,Snow-Covered,0.9205455482006073,True
+Snow-Covered/Snow (34).jpg,SN-034,Snow-Covered,watermark,on_condition,frost on the panel,Snow-Covered,0.5916875004768372,True
+Snow-Covered/Snow (63).jpg,SN-059,Snow-Covered,watermark,on_condition,snow on the panels; copyright line ignored,Snow-Covered,0.9025368392467499,True
+Snow-Covered/Snow (94).jpg,SN-085,Snow-Covered,screenshot,on_condition,snow patches; a little on the white wall,Snow-Covered,0.9595291912555695,True

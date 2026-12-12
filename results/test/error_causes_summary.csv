@@ -1,0 +1,9 @@
+cause,images,default_wrong,content_ids
+label_debatable,1,1,EL-054
+multi_condition,3,2,BD-137 DU-172 DU-060
+dust_boundary,5,1,CL-107 DU-100 DU-041 DU-042 DU-089
+closeup_framing,2,1,CL-044 CL-056
+view_scale,4,1,BD-064 EL-048 SN-023 SN-027
+low_quality,2,1,CL-058 DU-005
+look_alike,24,4,BD-050 BD-066 CL-175 CL-086 CL-087 CL-088 CL-090 DU-022 DU-035 DU-053 DU-055 DU-009 EL-002 EL-037 EL-045 EL-046 EL-009 EL-071 EL-084 PH-002 PH-019 PH-062 SN-111 SN-036
+unclear,7,0,BD-151 CL-113 CL-124 CL-184 CL-077 DU-029 DU-092

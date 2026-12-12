@@ -1,0 +1,101 @@
+[project]
+name = "solar-fault-classification"
+version = "0.1.0"
+description = "Solar-panel fault image classification: logistic regression, SVM, neural network, decision tree and k-NN on DINOv3 features, a fine-tuned CNN and ensembles"
+readme = "README.md"
+authors = [
+    { name = "Thiraphop Chantra" }
+]
+# 3.14.1 is excluded by torchvision; starting at 3.14.2 keeps the lock on current torch/torchvision.
+requires-python = ">=3.14.2,<3.15"
+dependencies = [
+    "huggingface-hub>=2.5.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.1",
+    "pillow>=13.0.0",
+    "pyyaml>=6.0.4",
+    "safetensors>=0.8.0",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "skops>=0.16.0",
+    "statsmodels>=0.15.0",
+    "timm>=1.0.31",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+solar-fault = "solar_fault_classification.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+# `uv sync` installs every group for development; a deployment can install a lean subset.
+default-groups = "all"
+
+# macOS gets torch from PyPI (CPU/MPS build). On Linux and Windows the PyPI wheels pull in
+# gigabytes of CUDA libraries, so those platforms use PyTorch's CPU-only index instead.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pyright]
+# Point pyright (the LSP plugin) at this project's .venv so imports resolve.
+venvPath = "."
+venv = ".venv"
+
+[tool.ruff]
+line-length = 100
+# Downloads (models, datasets, other caches) live in .cache; never lint or "fix" them.
+extend-exclude = [".cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short"
+markers = ["slow: long-running checks (a full rebuild of the S1 data files)"]
+
+[dependency-groups]
+audit = [
+    "cleanlab[datalab]>=2.9.0",
+    "cleanvision>=0.3.7",
+    "imagededup>=0.3.3.post2",
+    "imagehash>=4.3.2",
+    "open-clip-torch>=4.2.2",
+    "umap-learn>=0.6.0",
+]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+explain = [
+    "captum>=0.9.0",
+    "grad-cam>=1.5.7",
+]
+report = [
+    "fonttools>=4.69.1",
+    "pymupdf>=2.2",
+    "pythainlp>=5.4.0",
+    "typst>=0.15.2",
+    "uharfbuzz>=0.57.0",
+]
+
+# Optional supply-chain cooldown: refuse package versions published in the last
+# 7 days (protects against freshly compromised releases). To turn it on, uncomment
+# both lines; if pyproject.toml already has a [tool.uv] table, add only the second.
+# [tool.uv]
+# exclude-newer = "7 days"

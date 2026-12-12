@@ -1,0 +1,8 @@
+class,train,test,total,test_share
+Bird-drop,85,21,106,0.1981
+Clean,140,35,175,0.2
+Dusty,136,34,170,0.2
+Electrical-damage,57,15,72,0.2083
+Physical-Damage,32,8,40,0.2
+Snow-Covered,71,18,89,0.2022
+all,521,131,652,0.2009

@@ -1,0 +1,24 @@
+relpath,content_id,label,logreg_pred,svm_pred,knn_pred,dtree_pred,mlp_pred
+Bird-drop/Bird (100).jpg,BD-070,Bird-drop,Dusty,Dusty,Dusty,Dusty,Dusty
+Bird-drop/Bird (31).JPG,BD-025,Bird-drop,Electrical-damage,Electrical-damage,Electrical-damage,Electrical-damage,Electrical-damage
+Clean/Clean (109).jpg,CL-106,Clean,Dusty,Dusty,Dusty,Dusty,Dusty
+Clean/Clean (49).jpg,CL-048,Clean,Electrical-damage,Electrical-damage,Dusty,Electrical-damage,Electrical-damage
+Clean/Clean (53).jpg,CL-052,Clean,Electrical-damage,Dusty,Electrical-damage,Electrical-damage,Electrical-damage
+Clean/Clean (54).jpg,CL-053,Clean,Dusty,Dusty,Dusty,Electrical-damage,Dusty
+Clean/Clean (82).jpg,CL-081,Clean,Bird-drop,Dusty,Dusty,Dusty,Bird-drop
+Dusty/Dust (101).jpg,DU-097,Clean,Dusty,Dusty,Dusty,Dusty,Dusty
+Dusty/Dust (121).jpg,DU-117,Dusty,Clean,Clean,Clean,Bird-drop,Clean
+Dusty/Dust (124).jpg,DU-120,Dusty,Bird-drop,Bird-drop,Bird-drop,Bird-drop,Bird-drop
+Dusty/Dust (13).jpg,DU-013,Dusty,Clean,Clean,Clean,Clean,Clean
+Dusty/Dust (159).jpg,DU-155,Dusty,Bird-drop,Bird-drop,Bird-drop,Bird-drop,Bird-drop
+Dusty/Dust (17).jpg,DU-017,Dusty,Clean,Clean,Clean,Clean,Clean
+Dusty/Dust (176).jpg,DU-170,Dusty,Clean,Clean,Clean,Clean,Clean
+Dusty/Dust (177).jpg,DU-171,Dusty,Clean,Clean,Clean,Clean,Clean
+Dusty/Dust (19).jpg,DU-019,Dusty,Clean,Clean,Clean,Clean,Clean
+Dusty/Dust (66).jpg,DU-063,Dusty,Clean,Clean,Clean,Clean,Clean
+Dusty/Dust (8).jpg,DU-008,Dusty,Bird-drop,Bird-drop,Physical-Damage,Bird-drop,Bird-drop
+Electrical-damage/Electrical (31).jpg,EL-033,Electrical-damage,Physical-Damage,Physical-Damage,Physical-Damage,Bird-drop,Physical-Damage
+Electrical-damage/Electrical (71).jpg,EL-070,Electrical-damage,Dusty,Dusty,Bird-drop,Clean,Clean
+Electrical-damage/Electrical (97).jpg,EL-090,Electrical-damage,Physical-Damage,Physical-Damage,Physical-Damage,Physical-Damage,Physical-Damage
+Physical-Damage/Physical (45).jpg,PH-044,Physical-Damage,Bird-drop,Bird-drop,Bird-drop,Bird-drop,Bird-drop
+Physical-Damage/Physical (54).jpg,PH-051,Physical-Damage,Dusty,Dusty,Dusty,Bird-drop,Dusty
