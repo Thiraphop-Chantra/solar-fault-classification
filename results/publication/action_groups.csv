@@ -1,0 +1,5 @@
+group,n,correct_group,ci_low,ci_high,predicted_soiling,predicted_damage,predicted_clean,predicted_snow
+soiling,55,55,0.9351292391745754,1.0,55,0,0,0
+damage,23,20,0.6641108624628791,0.9722484925772068,2,20,0,1
+clean,35,32,0.7694249813411228,0.9819623601857825,1,2,32,0
+snow,18,18,0.8146980318621477,1.0,0,0,0,18

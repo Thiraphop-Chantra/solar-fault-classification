@@ -1,0 +1,51 @@
+{
+ "cv_difference_halfwidth_95": {
+  "logreg_vs_mlp": 0.02426982798019189,
+  "svm_vs_mlp": 0.02525412540780407,
+  "cnn_vs_mlp": 0.03387056485030746
+ },
+ "cv_difference_ci95_candidate_minus_mlp": {
+  "logreg_minus_mlp": [
+   -0.029669095379459276,
+   0.018870560580924504
+  ],
+  "svm_minus_mlp": [
+   -0.02984386899754765,
+   0.02066438181806049
+  ],
+  "cnn_minus_mlp": [
+   -0.038079356059098665,
+   0.02966177364151626
+  ]
+ },
+ "cv_difference_ci95_max_abs": 0.038079356059098665,
+ "leak_first_review_status": {
+  "Dusty/Dust (147).jpg": "not_a_candidate",
+  "Dusty/Dust (94).jpg": "not_a_candidate",
+  "Dusty/Dust (99).jpg": "not_a_candidate",
+  "Electrical-damage/Electrical (35).jpg": "judged_different"
+ },
+ "t_quantile_24df": 2.063898561628024,
+ "leak_found_same_scene": 4,
+ "same_scene_recall_of_second_search": 0.5692,
+ "leak_estimated_total": 7.027406886858748,
+ "leak_estimated_undetected": 3.0274068868587483,
+ "leak_undetected_share_of_test": 0.023109976235562962,
+ "leak_undetected_rounded": 3,
+ "default_drop_if_undetected_were_wrong_points": 2.2900763358778624,
+ "temperature_refit_max_shift": 0.0007679999999999909,
+ "pass2_changes": 16,
+ "pass2_changes_on_test_images": 0,
+ "pass2_images": 311,
+ "pass2_tool_and_control_overlap": 0,
+ "pass2_own_note_only": 47,
+ "test_groups": 113,
+ "test_multi_image_groups": 9,
+ "test_images_in_multi_image_groups": 27,
+ "paired_bootstrap_models_excluding_zero": [
+  "dtree"
+ ],
+ "n_boot": 2000,
+ "seed": 20261215,
+ "test_images_read": 0
+}

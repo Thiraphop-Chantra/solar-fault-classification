@@ -1,0 +1,28 @@
+{
+ "design": "publication/experiments/split_leakage_plan.md (D64), committed before this run",
+ "git_commit": "cfc47e6",
+ "feature_key": "dinov3_vitb16@512/centre/cls+mean/flip",
+ "n_kept_dev": 521,
+ "n_copy_files": 171,
+ "n_copy_exact": 62,
+ "n_copy_edited": 109,
+ "file_fold_seed": 20261216,
+ "model_seed": 20261215,
+ "f_heldout_with_relative_share": 0.36127167630057805,
+ "harness": "K reproduces every frozen acc_mean exactly; recomputed kept rows identical",
+ "feature_seconds": 81.7,
+ "fit_seconds": 182.2,
+ "total_seconds": 269.0,
+ "random_splits": {
+  "n_splits": 1000,
+  "n_files": 885,
+  "n_val": 177,
+  "share_same_photo_mean": 0.35301129943502824,
+  "share_same_photo_min": 0.23728813559322035,
+  "share_same_photo_max": 0.4745762711864407,
+  "share_same_group_mean": 0.4667853107344632,
+  "share_same_group_min": 0.3502824858757062,
+  "share_same_group_max": 0.5819209039548022
+ },
+ "test_images_read": 0
+}

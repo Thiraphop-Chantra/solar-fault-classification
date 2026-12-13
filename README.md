@@ -48,10 +48,13 @@ By ธีรภพ จันทรา and รัชพล พงษ์ไชย�
 - `results/`: every table the code produced (data, tuning, validation, test, audit)
 - `docs/frozen.md`: the frozen record of each model; `docs/licenses/`: third-party licence texts
 - `tests/` and `audit/`: the test suite and the independent audit scripts
+- `publication/experiments/` and `results/publication/`: the analyses added for the paper on this
+  project (below)
 
 Not included: the dataset pictures (their source lists no licence), the trained models and the
-pretrained weights. Decision numbers (D…) and stage numbers (S…) in the code comments refer to
-the project's working log, which is not published.
+pretrained weights. Decision numbers (D…) and stage numbers (S…) in the code comments, and the
+commit ids in some records, refer to the project's working log and history, which are not
+published.
 
 ## Running it
 
@@ -77,6 +80,39 @@ Tests that need the dataset pictures, the trained models or the pretrained weigh
   It checks every input first and stops before the test set.
 - Results were produced on macOS on Apple silicon, the only platform where reruns are checked to be
   bit-identical; elsewhere add `--no-strict`.
+
+## Analyses added for the paper
+
+The paper
+*Duplicate-Aware Evaluation of Five Classical Classifiers on Self-Supervised Features for Solar-Panel Fault Images*
+reports two analyses beyond the pipeline. Neither changes a model or a choice of the pipeline,
+and neither reads a test picture.
+
+- `publication/experiments/split_leakage.py` repeats the cross-validation of the five frozen
+  classical models on 692 development files, the 521 kept pictures and
+  171 exact or edited copies of them: once with every copy in the fold of its original, and
+  once with folds drawn over files, so that copies of one photograph can sit on both sides. Its
+  plan, committed before it ran, is `publication/experiments/split_leakage_plan.md`. It needs the
+  pictures and the DINOv3 weights placed as for the pipeline, and reads the features of the
+  development pictures from `data/processed/features/`, where `train-classical` writes them:
+
+  ```bash
+  uv run --no-sync solar-fault prepare-data --out runs/classical
+  uv run --no-sync solar-fault train-classical --out runs/classical
+  uv run --no-sync python publication/experiments/split_leakage.py
+  ```
+
+  The script itself took 4.5 minutes on CPU.
+- `publication/experiments/extra_analyses.py` computes further statistics from the saved
+  predictions and result tables alone: a paired bootstrap over picture groups on the test set,
+  exact intervals of the default model's test recall per class and per maintenance action,
+  intervals of the cross-validated accuracy differences, and an estimate of the same-scene test
+  leaks the audit missed. It needs no pictures, models or weights:
+  `uv run --no-sync python publication/experiments/extra_analyses.py`.
+- `publication/experiments/environment.py` records the machine the results were produced on
+  (macOS only).
+
+Their outputs are in `results/publication/`.
 
 ## Data and licences
 

@@ -1,0 +1,9 @@
+{
+ "machine": "MacBook Air",
+ "model_identifier": "Mac17,4",
+ "cpu": "Apple M5",
+ "memory_gb": "16",
+ "os": "macOS 27.2.1",
+ "arch": "arm64",
+ "note": "CPU only; every training run of the project used this machine (D4, D31)"
+}
