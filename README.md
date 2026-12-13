@@ -48,8 +48,9 @@ By ธีรภพ จันทรา and รัชพล พงษ์ไชย�
 - `results/`: every table the code produced (data, tuning, validation, test, audit)
 - `docs/frozen.md`: the frozen record of each model; `docs/licenses/`: third-party licence texts
 - `tests/` and `audit/`: the test suite and the independent audit scripts
-- `publication/experiments/` and `results/publication/`: the analyses added for the paper on this
-  project (below)
+- `publication/solar-fault-classification-paper.pdf`: a paper on this project (not peer
+  reviewed); `publication/experiments/` and `results/publication/`: the analyses added for it
+  (below)
 
 Not included: the dataset pictures (their source lists no licence), the trained models and the
 pretrained weights. Decision numbers (D…) and stage numbers (S…) in the code comments, and the
@@ -84,7 +85,7 @@ Tests that need the dataset pictures, the trained models or the pretrained weigh
 ## Analyses added for the paper
 
 The paper
-*Duplicate-Aware Evaluation of Five Classical Classifiers on Self-Supervised Features for Solar-Panel Fault Images*
+[*Duplicate-Aware Evaluation of Five Classical Classifiers on Self-Supervised Features for Solar-Panel Fault Images*](https://github.com/Thiraphop-Chantra/solar-fault-classification/blob/main/publication/solar-fault-classification-paper.pdf)
 reports two analyses beyond the pipeline. Neither changes a model or a choice of the pipeline,
 and neither reads a test picture.
 
